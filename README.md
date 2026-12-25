@@ -57,4 +57,4 @@ Running from source needs Python 3.10 (64 bit, with tkinter) and nothing else: `
 python -m unittest discover -s tests          # with $env:REKORDJOG_TEST_VIRTUAL_MIDI = '1' also with real virtual ports
 ```
 
-`bau\bauen.py` builds the `.exe` and the ZIP; how to is written at the top of that file. Technical notes (German): [docs/TECHNIK.md](docs/TECHNIK.md).
+`bau\bauen.py` builds the `.exe` and the ZIP; how to is written at the top of that file. Technical notes: [docs/TECHNICAL.md](docs/TECHNICAL.md).

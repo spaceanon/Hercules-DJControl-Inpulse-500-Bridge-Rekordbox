@@ -94,4 +94,4 @@ class GuidesTest(unittest.TestCase):
         self.assertRegex(text, r"\(https://\S+\.github\.io/\S+/ANLEITUNG\.html\)")
         self.assertNotRegex(text, r"\]\((GUIDE|ANLEITUNG)\.html\)")            # GitHub would show the source text
         self.assertNotRegex(text, "[äöüß]")
-        self.assertTrue((ROOT / "docs" / "TECHNIK.md").is_file())
+        self.assertTrue((ROOT / "docs" / "TECHNICAL.md").is_file())
