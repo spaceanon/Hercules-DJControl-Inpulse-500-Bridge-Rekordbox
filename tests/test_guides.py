@@ -90,7 +90,8 @@ class GuidesTest(unittest.TestCase):
 
     def test_readme_is_english_with_a_german_part_and_both_guides(self):
         text = read("README.md")
-        self.assertIn("(GUIDE.html)", text)
-        self.assertIn("(ANLEITUNG.html)", text)
+        self.assertRegex(text, r"\(https://\S+\.github\.io/\S+/GUIDE\.html\)")
+        self.assertRegex(text, r"\(https://\S+\.github\.io/\S+/ANLEITUNG\.html\)")
+        self.assertNotRegex(text, r"\]\((GUIDE|ANLEITUNG)\.html\)")            # GitHub would show the source text
         self.assertIn("## Deutsch", text)
         self.assertTrue((ROOT / "docs" / "TECHNIK.md").is_file())

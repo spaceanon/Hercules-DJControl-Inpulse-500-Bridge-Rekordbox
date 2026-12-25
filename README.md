@@ -1,10 +1,10 @@
-# Inpulse 500 Bridge Rekordbox for the Hercules DJControl Inpulse 500
+# Hercules DJControl Inpulse 500 Bridge Rekordbox
 
 **Unofficial project, not made by or connected to Hercules or AlphaTheta/Pioneer DJ.** *Inoffizielles Projekt, nicht von Hercules oder AlphaTheta/Pioneer DJ und nicht mit ihnen verbunden.*
 
 **Inpulse 500 Bridge Rekordbox** makes the Hercules DJControl Inpulse 500 work with Rekordbox **7.3.0** and **7.2.14** on Windows 10 and 11 (64 bit): jog wheels, buttons, faders, pads and lights. It never writes into Rekordbox.
 
-**[⬇ Download the latest version](../../releases/latest)** · [Guide with pictures](GUIDE.html) (download the ZIP and open it in the browser)
+**[⬇ Download the latest version](../../releases/latest)** · [Guide with pictures](https://spaceanon.github.io/Hercules-DJControl-Inpulse-500-Bridge-Rekordbox/GUIDE.html)
 
 ![The window: every pad group can be placed freely](docs/bilder/pads-en.png)
 
@@ -18,7 +18,7 @@ You need Rekordbox with at least the **Core plan** (new users get a trial), the 
 4. In Rekordbox under **Preferences → Controller → Deck → JOG**, remove the tick at “After turning on the cue button and spinning the jog, the track returns to the cue point and pause.”
 5. From then on: first **Start** in this program, then open Rekordbox.
 
-Every step with pictures: **[GUIDE.html](GUIDE.html)** (English) · **[ANLEITUNG.html](ANLEITUNG.html)** (German). Both are in the ZIP. GitHub shows only their source text, so open them from the unpacked folder.
+Every step with pictures: **[Guide](https://spaceanon.github.io/Hercules-DJControl-Inpulse-500-Bridge-Rekordbox/GUIDE.html)** (English) · **[Anleitung](https://spaceanon.github.io/Hercules-DJControl-Inpulse-500-Bridge-Rekordbox/ANLEITUNG.html)** (German). Both are in the ZIP, too.
 
 ![The tab Setup with every line green](docs/bilder/setup-en.png)
 
@@ -40,7 +40,7 @@ Look into section 7 of the guide first. If that does not help, open an issue her
 
 **Inpulse 500 Bridge Rekordbox** verbindet den Hercules DJControl Inpulse 500 mit Rekordbox **7.3.0** und **7.2.14** unter Windows 10 und 11 (64 Bit): Jogwheels, Tasten, Fader, Pads und Lichter. Getestet mit Windows 10, mit Windows 11 noch nicht.
 
-**[⬇ Neueste Version herunterladen](../../releases/latest)**
+**[⬇ Neueste Version herunterladen](../../releases/latest)** · [Anleitung mit Bildern](https://spaceanon.github.io/Hercules-DJControl-Inpulse-500-Bridge-Rekordbox/ANLEITUNG.html)
 
 ![Das Fenster auf Deutsch](docs/bilder/pads-de.png)
 
@@ -52,7 +52,7 @@ Jede andere Rekordbox-Version geht auch. Nur Browser-Ring im Takt, Beatmatch Gui
 4. Entferne in Rekordbox unter **Voreinstellungen → Controller → Deck → JOG** den Haken bei „Nach dem Einschalten der Cue-Taste und dem Drehen des Jog kehrt der Track zum Cue-Punkt zurück und pausiert.“
 5. Ab dann immer: zuerst **Start** in diesem Programm, dann Rekordbox öffnen.
 
-Alles Weitere steht in der **[ANLEITUNG.html](ANLEITUNG.html)**.
+Alles Weitere steht in der **[Anleitung](https://spaceanon.github.io/Hercules-DJControl-Inpulse-500-Bridge-Rekordbox/ANLEITUNG.html)**.
 
 ## License
 
