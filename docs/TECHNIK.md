@@ -1,6 +1,6 @@
 # RekordJog für DJControl Inpulse 500: technische Notizen (Deutsch)
 
-**Für Anwender: die verständliche Schritt-für-Schritt-Anleitung steht in [ANLEITUNG.html](../ANLEITUNG.html), die englische in [GUIDE.html](../GUIDE.html).** Dieser Text hier ist die technische Beschreibung (Messungen, Kommandozeilenoptionen); die Übersicht steht in der [README](../README.md).
+**Für Anwender: die verständliche Schritt-für-Schritt-Anleitung steht in [ANLEITUNG.html](https://spaceanon.github.io/Hercules-DJControl-Inpulse-500-Bridge-Rekordbox/ANLEITUNG.html), die englische in [GUIDE.html](https://spaceanon.github.io/Hercules-DJControl-Inpulse-500-Bridge-Rekordbox/GUIDE.html).** Dieser Text hier ist die technische Beschreibung (Messungen, Kommandozeilenoptionen); die Übersicht steht in der [README](../README.md).
 
 **Inoffizielles Projekt, nicht von Hercules oder AlphaTheta/Pioneer DJ und nicht mit ihnen verbunden.** *Unofficial project, not made by or connected to Hercules or AlphaTheta/Pioneer DJ.* Lizenzen der verwendeten Fremdteile: [THIRD_PARTY_LICENSES.md](../THIRD_PARTY_LICENSES.md).
 
