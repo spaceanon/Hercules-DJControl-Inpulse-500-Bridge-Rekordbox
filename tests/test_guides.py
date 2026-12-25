@@ -88,10 +88,10 @@ class GuidesTest(unittest.TestCase):
         self.assertIn(f"{len(GROUP_BY_KEY)} Pad-Gruppen", read("ANLEITUNG.html"))
         self.assertIn(f"{len(GROUP_BY_KEY)} pad groups", read("GUIDE.html"))
 
-    def test_readme_is_english_with_a_german_part_and_both_guides(self):
+    def test_readme_is_english_and_links_both_guides(self):
         text = read("README.md")
         self.assertRegex(text, r"\(https://\S+\.github\.io/\S+/GUIDE\.html\)")
         self.assertRegex(text, r"\(https://\S+\.github\.io/\S+/ANLEITUNG\.html\)")
         self.assertNotRegex(text, r"\]\((GUIDE|ANLEITUNG)\.html\)")            # GitHub would show the source text
-        self.assertIn("## Deutsch", text)
+        self.assertNotRegex(text, "[äöüß]")
         self.assertTrue((ROOT / "docs" / "TECHNIK.md").is_file())

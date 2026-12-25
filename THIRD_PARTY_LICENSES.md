@@ -1,23 +1,23 @@
-# Lizenzen und Hinweise zu Fremdteilen
+# Licenses and notes on third-party parts
 
-Diese Datei enthält die Lizenztexte der Fremdteile, die „Inpulse 500 Bridge Rekordbox“ nutzt. Die Texte sind unverändert aus den lokalen Quellen übernommen (Pfad jeweils dabei). Der Lizenztext des Programms selbst steht in `LICENSE`.
+This file holds the license texts of the third-party parts that “Inpulse 500 Bridge Rekordbox” uses. The texts are unchanged copies of the sources (named with each text). The license of the program itself is in `LICENSE`.
 
-**Inoffizielles Projekt, nicht von Hercules oder AlphaTheta/Pioneer DJ und nicht mit ihnen verbunden.** *Unofficial project, not made by or connected to Hercules or AlphaTheta/Pioneer DJ.* Rekordbox ist eine Marke von AlphaTheta Corporation, Hercules und DJControl Inpulse sind Marken von Guillemot Corporation. Marken- und Produktnamen dienen nur der Beschreibung der Kompatibilität.
+**Unofficial project, not made by or connected to Hercules or AlphaTheta/Pioneer DJ.** Rekordbox is a trademark of AlphaTheta Corporation; Hercules and DJControl Inpulse are trademarks of Guillemot Corporation. Brand and product names are only used to describe compatibility.
 
-| Teil | Wofür | Lizenz |
+| Part | Used for | License |
 |---|---|---|
-| RekordJog von timkondratiev | Grundlage des Projekts (Idee, Aufbau der Jog-Übersetzung) | MIT, Abschnitt 1 |
-| rkbx_wave von mrmilbe | Art, wie die Werte im Speicher von Rekordbox liegen (Aufbau der Zeigerketten) | MIT, Abschnitt 2 |
-| rkbx_wave_den (Fork von rkbx_wave) | Lesender Zugriff auf die Rekordbox-Bibliothek für die gespeicherten Pad-Farben: zwei Zeilen daraus liegen in der ZIP als eigene Datei `stored-colors/library-key.txt`; dazu die SQLCipher-Bauanleitung | MIT, Abschnitt 3 |
-| SQLCipher 4.5.6 (Zetetic LLC) | `data/sqlcipher-pad.dll` (aus dem Quelltext in rkbx_wave_den gebaut, mit SQLite 3.44.2) | BSD, Abschnitt 4 |
-| SQLite 3.44.2 | Teil von SQLCipher | Gemeinfrei (Public Domain), Abschnitt 5 |
-| Schrift Barlow (The Barlow Project Authors) | Schrift des Fensters, unverändert in `rekordjog500/fonts/` | SIL Open Font License 1.1, Abschnitt 6 |
-| Python 3.10.10 mit Tcl/Tk 8.6.12, OpenSSL 1.1.1s, zlib, Expat, libffi und der Microsoft-Laufzeit (`VCRUNTIME140.dll`) | nur in der `.exe`: führt das Programm aus | siehe Abschnitt 7 |
-| Starter von PyInstaller 6.16.0 | nur in der `.exe`: startet Python | GPL 2 mit Ausnahme für gebaute Programme, siehe Abschnitt 7 |
+| RekordJog by timkondratiev | Basis of the project (idea, structure of the jog translation) | MIT, section 1 |
+| rkbx_wave by mrmilbe | How the values are laid out in the memory of Rekordbox (structure of the pointer chains) | MIT, section 2 |
+| rkbx_wave_den (fork of rkbx_wave) | Read-only access to the Rekordbox library for the stored pad colors: two lines of it are in the ZIP as a file of their own, `stored-colors/library-key.txt`; also the build instructions for SQLCipher | MIT, section 3 |
+| SQLCipher 4.5.6 (Zetetic LLC) | `data/sqlcipher-pad.dll` (built from the source in rkbx_wave_den, with SQLite 3.44.2) | BSD, section 4 |
+| SQLite 3.44.2 | Part of SQLCipher | Public domain, section 5 |
+| Barlow font (The Barlow Project Authors) | Font of the window, unchanged in `rekordjog500/fonts/` | SIL Open Font License 1.1, section 6 |
+| Python 3.10.10 with Tcl/Tk 8.6.12, OpenSSL 1.1.1s, zlib, Expat, libffi and the Microsoft runtime (`VCRUNTIME140.dll`) | only in the `.exe`: runs the program | see section 7 |
+| Starter of PyInstaller 6.16.0 | only in the `.exe`: starts Python | GPL 2 with an exception for built programs, see section 7 |
 
 ## 1. RekordJog (timkondratiev)
 
-Quelle: `references/timkondratev/LICENSE` (https://github.com/timkondratev/RekordJog, Commit 9d6e33d614373e58003f9da12b67e4aa8577c32a)
+Source: `references/timkondratev/LICENSE` (https://github.com/timkondratev/RekordJog, Commit 9d6e33d614373e58003f9da12b67e4aa8577c32a)
 
 ```text
 MIT License
@@ -45,7 +45,7 @@ SOFTWARE.
 
 ## 2. rkbx_wave (mrmilbe)
 
-Quelle: `references/phase12/rkbx_wave/LICENSE` (https://github.com/mrmilbe/rkbx_wave, Commit a41afd28260e4bba1f14f11343f65c8735599c75)
+Source: `references/phase12/rkbx_wave/LICENSE` (https://github.com/mrmilbe/rkbx_wave, Commit a41afd28260e4bba1f14f11343f65c8735599c75)
 
 ```text
 MIT License
@@ -71,9 +71,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## 3. rkbx_wave_den (Fork von rkbx_wave)
+## 3. rkbx_wave_den (fork of rkbx_wave)
 
-Quelle: `references/phase12/rkbx_wave_den/LICENSE`
+Source: `references/phase12/rkbx_wave_den/LICENSE`
 
 ```text
 MIT License
@@ -101,7 +101,7 @@ SOFTWARE.
 
 ## 4. SQLCipher (Zetetic LLC)
 
-`data/sqlcipher-pad.dll` ist SQLCipher 4.5.6 (mit SQLite 3.44.2), gebaut aus `app/third_party/sqlcipher` von rkbx_wave_den (dort mit der Windows-CNG-Krypto-Anbindung `crypto_cng.c`). Quelle des Lizenztextes: `references/phase12/rkbx_wave_den/app/third_party/sqlcipher/LICENSE.md`
+`data/sqlcipher-pad.dll` is SQLCipher 4.5.6 (with SQLite 3.44.2), built from `app/third_party/sqlcipher` of rkbx_wave_den (with its Windows CNG crypto provider `crypto_cng.c`). Source of the license text: `references/phase12/rkbx_wave_den/app/third_party/sqlcipher/LICENSE.md`
 
 ```text
 Copyright (c) 2008-2023, ZETETIC LLC
@@ -132,7 +132,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ## 5. SQLite
 
-SQLCipher enthält SQLite. Hinweis aus dem Kopf von `sqlite3.c` (Version 3.44.2, `references/phase12/rkbx_wave_den/app/third_party/sqlcipher/sqlite3.c`):
+SQLCipher contains SQLite. Notice from the head of `sqlite3.c` (Version 3.44.2, `references/phase12/rkbx_wave_den/app/third_party/sqlcipher/sqlite3.c`):
 
 ```text
 The author disclaims copyright to this source code.  In place of
@@ -143,9 +143,9 @@ a legal notice, here is a blessing:
    May you share freely, never taking more than you give.
 ```
 
-## 6. Barlow (Schrift)
+## 6. Barlow (font)
 
-Quelle: `rekordjog500/fonts/OFL.txt` (https://github.com/jpt/barlow, geladen aus https://github.com/google/fonts/tree/main/ofl/barlow). Mitgeliefert: Regular, Medium, SemiBold, unverändert.
+Source: `rekordjog500/fonts/OFL.txt` (https://github.com/jpt/barlow, downloaded from https://github.com/google/fonts/tree/main/ofl/barlow). Included: Regular, Medium, SemiBold, unchanged.
 
 ```text
 Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
@@ -243,16 +243,16 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 ```
 
-## 7. Nur in der .exe: Python und PyInstaller
+## 7. Only in the .exe: Python and PyInstaller
 
-Die ZIP mit `Inpulse 500 Bridge Rekordbox.exe` enthält zusätzlich diese Teile. Ihre Lizenztexte liegen in der ZIP im Ordner `licenses`:
+The ZIP with `Inpulse 500 Bridge Rekordbox.exe` also contains these parts. Their license texts are in the folder `licenses` of the ZIP:
 
-- `Python-LICENSE.txt`: Python 3.10.10 (Python Software Foundation License), OpenSSL 1.1.1s (OpenSSL- und SSLeay-Lizenz), Tcl/Tk 8.6.12 (Tcl/Tk-Lizenz) und die Bedingungen von Microsoft für `VCRUNTIME140.dll`. Es ist die unveränderte Datei aus der Windows-Ausgabe von python.org. Sie nennt auch bzip2, das nicht mitgeliefert wird. This product includes software developed by the OpenSSL Project for use in the OpenSSL Toolkit (http://www.openssl.org/). This product includes cryptographic software written by Eric Young (eay@cryptsoft.com).
-- `python-parts-LICENSES.txt`: zlib, Expat und libffi, kopiert aus <https://docs.python.org/3.10/license.html>.
-- `PyInstaller-COPYING.txt`: der Starter von PyInstaller 6.16.0 steht unter der GPL 2 mit einer Ausnahme. Sie erlaubt, damit gebaute Programme unter jeder Lizenz weiterzugeben. Das Programm selbst bleibt unter der MIT-Lizenz.
+- `Python-LICENSE.txt`: Python 3.10.10 (Python Software Foundation License), OpenSSL 1.1.1s (OpenSSL and SSLeay licenses), Tcl/Tk 8.6.12 (Tcl/Tk license) and the terms of Microsoft for `VCRUNTIME140.dll`. It is the unchanged file from the Windows edition of python.org. It also names bzip2, which is not included. This product includes software developed by the OpenSSL Project for use in the OpenSSL Toolkit (http://www.openssl.org/). This product includes cryptographic software written by Eric Young (eay@cryptsoft.com).
+- `python-parts-LICENSES.txt`: zlib, Expat and libffi, copied from <https://docs.python.org/3.10/license.html>.
+- `PyInstaller-COPYING.txt`: the starter of PyInstaller 6.16.0 is under the GPL 2 with an exception. It allows programs built with it to be passed on under any license. The program itself stays under the MIT license.
 
-## Nicht mitgeliefert
+## Not included
 
-- Der virtuelle MIDI-Treiber **teVirtualMIDI** von Tobias Erichsen (Teil von **loopMIDI**) gehört nicht zu diesem Projekt und wird nicht mitgeliefert (eine Genehmigung zum Mitliefern liegt nicht vor). Fehlt der Treiber, bietet das Fenster den Knopf „loopMIDI installieren“: Er lädt das Installationsprogramm erst nach dem Klick direkt von der offiziellen Seite <https://www.tobias-erichsen.de/software/loopmidi.html> (nur https, nur tobias-erichsen.de) und startet es; Installation und Lizenz bestätigt der Nutzer selbst, bei Fehlschlag öffnet sich nur die offizielle Seite im Browser. RekordJog speichert, verändert und verteilt keine Dateien von loopMIDI. Der Nutzer legt in loopMIDI keinen Port an, RekordJog erstellt seine Ports selbst.
+- The virtual MIDI driver **teVirtualMIDI** by Tobias Erichsen (part of **loopMIDI**) does not belong to this project and is not included (there is no permission to include it). If the driver is missing, the window offers the button “Install loopMIDI”: only after the click it downloads the installer directly from the official page <https://www.tobias-erichsen.de/software/loopmidi.html> (only https, only tobias-erichsen.de) and starts it; the user confirms the installation and the license. If that fails, only the official page opens in the browser. This program does not keep, change or pass on any files of loopMIDI. The user creates no port in loopMIDI, the program creates its ports itself.
 - English: the virtual MIDI driver **teVirtualMIDI** by Tobias Erichsen (part of **loopMIDI**) is not part of this project and is not shipped (there is no permission to ship it). If it is missing, the window offers an “Install loopMIDI” button: only after the click does it download the installer straight from the official page <https://www.tobias-erichsen.de/software/loopmidi.html> (https only, tobias-erichsen.de only) and start it; the user confirms the installation and the license; if the download fails, only the official page opens in the browser. RekordJog does not store, change or redistribute any loopMIDI file. The user creates no port in loopMIDI; RekordJog creates its own ports.
-- Rekordbox selbst und Teile davon werden nicht mitgeliefert. Die Datei `stored-colors/library-key.txt` in der ZIP stammt aus dem öffentlichen Projekt rkbx_wave_den (Abschnitt 3), nicht aus Rekordbox. Ohne sie läuft alles außer den gespeicherten Pad-Farben. Im Quelltext-Projekt liegt sie nur im ignorierten Ordner `lokal/`.
+- Rekordbox itself and parts of it are not included. The file `stored-colors/library-key.txt` in the ZIP comes from the public project rkbx_wave_den (section 3), not from Rekordbox. Without it everything works except the stored pad colors. It is not part of the source project.

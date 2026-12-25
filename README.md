@@ -1,6 +1,6 @@
 # Hercules DJControl Inpulse 500 Bridge Rekordbox
 
-**Unofficial project, not made by or connected to Hercules or AlphaTheta/Pioneer DJ.** *Inoffizielles Projekt, nicht von Hercules oder AlphaTheta/Pioneer DJ und nicht mit ihnen verbunden.*
+**Unofficial project, not made by or connected to Hercules or AlphaTheta/Pioneer DJ.**
 
 **Inpulse 500 Bridge Rekordbox** makes the Hercules DJControl Inpulse 500 work with Rekordbox **7.3.0** and **7.2.14** on Windows 10 and 11 (64 bit): jog wheels, buttons, faders, pads and lights. It never writes into Rekordbox.
 
@@ -35,24 +35,6 @@ You can use any other Rekordbox version too: jog wheels, pads, buttons, faders a
 ## Something does not work?
 
 Look into section 7 of the guide first. If that does not help, open an issue here. Say which version of Rekordbox and Windows you use. In the tab **Log**, the program can make an error report: it is only saved on your desktop, nothing is sent. Look at it before you attach it.
-
-## Deutsch
-
-**Inpulse 500 Bridge Rekordbox** verbindet den Hercules DJControl Inpulse 500 mit Rekordbox **7.3.0** und **7.2.14** unter Windows 10 und 11 (64 Bit): Jogwheels, Tasten, Fader, Pads und Lichter. Getestet mit Windows 10, mit Windows 11 noch nicht.
-
-**[⬇ Neueste Version herunterladen](../../releases/latest)** · [Anleitung mit Bildern](https://spaceanon.github.io/Hercules-DJControl-Inpulse-500-Bridge-Rekordbox/ANLEITUNG.html)
-
-![Das Fenster auf Deutsch](docs/bilder/pads-de.png)
-
-Jede andere Rekordbox-Version geht auch. Nur Browser-Ring im Takt, Beatmatch Guide, Trackende-Warnung und gespeicherte Hot-Cue-Farben sind dann aus.
-
-1. Lade `Inpulse-500-Bridge-Rekordbox-….zip` von der [Release-Seite](../../releases/latest) und entpacke die ganze Datei.
-2. Klicke doppelt auf **Inpulse 500 Bridge Rekordbox.exe**. Warnt Windows vor einem unbekannten Herausgeber: **Weitere Informationen**, dann **Trotzdem ausführen**.
-3. Mach im Reiter **Setup** jede Zeile grün. Neben jedem roten Kreuz steht ein Knopf, der hilft. Dort stellst du auch die Sprache um.
-4. Entferne in Rekordbox unter **Voreinstellungen → Controller → Deck → JOG** den Haken bei „Nach dem Einschalten der Cue-Taste und dem Drehen des Jog kehrt der Track zum Cue-Punkt zurück und pausiert.“
-5. Ab dann immer: zuerst **Start** in diesem Programm, dann Rekordbox öffnen.
-
-Alles Weitere steht in der **[Anleitung](https://spaceanon.github.io/Hercules-DJControl-Inpulse-500-Bridge-Rekordbox/ANLEITUNG.html)**.
 
 ## License
 

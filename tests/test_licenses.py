@@ -47,7 +47,8 @@ class LicenseFilesTest(unittest.TestCase):
         self.assertEqual(de.TEXTS["unofficial.long"], NOTICE_UNOFFICIAL)
         self.assertEqual(en.TEXTS["unofficial.long"], NOTICE_UNOFFICIAL_EN)
         for name in ("README.md", "ANLEITUNG.html", "GUIDE.html", "THIRD_PARTY_LICENSES.md"):
-            self.assertIn(NOTICE_UNOFFICIAL, self.read(name), name)         # both languages everywhere
+            if name.endswith(".html"):                                      # README and licenses: English only
+                self.assertIn(NOTICE_UNOFFICIAL, self.read(name), name)
             self.assertIn(NOTICE_UNOFFICIAL_EN, self.read(name), name)
         self.assertRegex(self.read("rekordjog500/__main__.py"), r'print\(NOTICE_UNOFFICIAL_EN')
 
