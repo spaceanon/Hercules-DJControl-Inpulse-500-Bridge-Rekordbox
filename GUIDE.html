@@ -89,7 +89,7 @@
   <li>Press <strong>Open Rekordbox</strong>. Rekordbox asks for an audio driver for the DDJ-SX: click <strong>Skip</strong>, then <strong>OK</strong>. Do not install anything.</li>
   <li>Rekordbox must be in <strong>PERFORMANCE</strong> mode (top left). Click <strong>MIDI</strong> at the top right. Choose the device <strong>Inpulse 500 Bridge Rekordbox</strong>. Do not take “DJControl Inpulse 500”. Click <strong>Import</strong>.</li>
   <li>In this program press <strong>Copy the file path</strong>. In the import window of Rekordbox click into the field for the file name, press <kbd>Ctrl</kbd>+<kbd>V</kbd> and then <strong>Open</strong>.</li>
-  <li>Save. Close Rekordbox, then press <strong>Stop</strong> in this program.</li>
+  <li>Save. Close Rekordbox, then press <strong>Stop</strong> in this program. Do not skip this: until the restart some things may not work in Rekordbox, for example the EQ knobs.</li>
 </ol>
 <p>The line Mapping now has a green tick, and “All done, you can start” is at the top.</p>
 <figure id="bild4"><img src="docs/bilder/mapping-en.png" width="890" height="363" alt="The five steps in the window, with buttons">
@@ -368,6 +368,7 @@
 <table>
   <tr><th>Problem</th><th>Solution</th></tr>
   <tr><td>Nothing reacts in Rekordbox</td><td>Rekordbox was started before the bridge. Close Rekordbox, press <strong>Start</strong> in this program, wait for “Running”, open Rekordbox again.</td></tr>
+  <tr><td>EQ or other knobs do not work the first time</td><td>After the import of the mapping Rekordbox needs a restart. Close Rekordbox, press <strong>Stop</strong>, then <strong>Start</strong>, and open Rekordbox again.</td></tr>
   <tr><td>Tempo fader, deck numbers, Quantize or some pad groups do nothing</td><td>The mapping is missing. Import it: <a href="#mapping">step 4</a>. The line Mapping in the tab Setup must have a green tick.</td></tr>
   <tr><td>Rekordbox says “You cannot change the assignment for this MIDI code.”</td><td>You have made rows of your own with the same MIDI code (starting with 9C or 9F). Delete them and import again.</td></tr>
   <tr><td>The track jumps back when you scratch, or the jog wheel does not react without vinyl</td><td>Remove the tick described in <a href="#cuejog">step 6</a>.</td></tr>

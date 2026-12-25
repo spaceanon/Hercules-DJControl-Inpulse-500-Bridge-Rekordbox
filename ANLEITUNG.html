@@ -89,7 +89,7 @@
   <li>Drücke <strong>Rekordbox öffnen</strong>. Rekordbox fragt nach einem Audiotreiber für den DDJ-SX: Klicke auf <strong>Überspringen</strong>, dann auf <strong>OK</strong>. Installiere nichts.</li>
   <li>Rekordbox muss im Modus <strong>PERFORMANCE</strong> sein (oben links). Klicke oben rechts auf <strong>MIDI</strong>. Wähle das Gerät <strong>Inpulse 500 Bridge Rekordbox</strong>. Nimm nicht „DJControl Inpulse 500“. Klicke auf <strong>Import</strong> (oder „Importieren“).</li>
   <li>Drücke in diesem Programm auf <strong>Dateipfad kopieren</strong>. Klicke im Import-Fenster von Rekordbox in das Feld für den Dateinamen, drücke <kbd>Strg</kbd>+<kbd>V</kbd> und dann <strong>Öffnen</strong>.</li>
-  <li>Speichere. Schließe Rekordbox und drücke dann in diesem Programm auf <strong>Stopp</strong>.</li>
+  <li>Speichere. Schließe Rekordbox und drücke dann in diesem Programm auf <strong>Stopp</strong>. Lass das nicht aus: Bis zum Neustart kann in Rekordbox einiges nicht gehen, zum Beispiel die EQ-Regler.</li>
 </ol>
 <p>Die Zeile Mapping hat jetzt ein grünes Häkchen, und oben steht „Fertig, du kannst starten“.</p>
 <figure id="bild4"><img src="docs/bilder/mapping-de.png" width="890" height="363" alt="Die fünf Schritte im Fenster, mit Knöpfen">
@@ -368,6 +368,7 @@
 <table>
   <tr><th>Problem</th><th>Lösung</th></tr>
   <tr><td>In Rekordbox reagiert nichts</td><td>Rekordbox wurde vor der Brücke gestartet. Schließe Rekordbox, drücke in diesem Programm <strong>Start</strong>, warte auf „Läuft“, öffne Rekordbox wieder.</td></tr>
+  <tr><td>EQ oder andere Regler gehen beim ersten Mal nicht</td><td>Nach dem Import des Mappings braucht Rekordbox einen Neustart. Schließe Rekordbox, drücke <strong>Stopp</strong>, dann <strong>Start</strong>, und öffne Rekordbox wieder.</td></tr>
   <tr><td>Tempofader, Decknummern, Quantize oder einige Pad-Gruppen tun nichts</td><td>Das Mapping fehlt. Importiere es: <a href="#mapping">Schritt 4</a>. Die Zeile Mapping im Reiter Einrichtung muss ein grünes Häkchen haben.</td></tr>
   <tr><td>Rekordbox sagt „Sie können die Zuweisung für diesen MIDI-Code nicht ändern.“</td><td>Du hast eigene Zeilen mit demselben MIDI-Code angelegt (Anfang 9C oder 9F). Lösche sie und importiere noch einmal.</td></tr>
   <tr><td>Der Track springt beim Scratchen zurück, oder das Jogwheel reagiert ohne Vinyl nicht</td><td>Entferne den Haken aus <a href="#cuejog">Schritt 6</a>.</td></tr>
