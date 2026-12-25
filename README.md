@@ -1,8 +1,15 @@
 # Hercules DJControl Inpulse 500 Bridge Rekordbox
 
-**Unofficial project, not made by or connected to Hercules or AlphaTheta/Pioneer DJ.**
+**Play Rekordbox with your Hercules DJControl Inpulse 500, almost like with a Pioneer controller.**
 
-**Inpulse 500 Bridge Rekordbox** makes the Hercules DJControl Inpulse 500 work with Rekordbox **7.3.0** and **7.2.14** on Windows 10 and 11 (64 bit): jog wheels, buttons, faders, pads and lights. It never writes into Rekordbox.
+This small Windows program runs between the controller and Rekordbox and translates in both directions:
+
+- **Controller → Rekordbox:** Rekordbox sees a Pioneer DDJ-SX. Jog wheels, pads, buttons and faders do what they should, including scratching.
+- **Rekordbox → controller:** the lights on the Hercules show what happens in Rekordbox: pad colors, the beat, the Beatmatch Guide and a warning before the track ends.
+
+You choose in a simple window what the pads do. The program does not change Rekordbox itself. All features work with Rekordbox **7.3.0** and **7.2.14** on Windows 10 and 11 (64 bit), other versions work without a few extras.
+
+*Unofficial project, not made by or connected to Hercules or AlphaTheta/Pioneer DJ.*
 
 **[⬇ Download the latest version](../../releases/latest)** · [Guide with pictures](https://spaceanon.github.io/Hercules-DJControl-Inpulse-500-Bridge-Rekordbox/GUIDE.html)
 
