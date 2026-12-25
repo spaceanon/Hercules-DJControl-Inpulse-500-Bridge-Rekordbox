@@ -1,0 +1,14 @@
+/references/
+/backups/
+/captures/
+__pycache__/
+*.pyc
+/lokal/
+# teVirtualMIDI / loopMIDI (Tobias Erichsen): driver files are never passed on with this project
+*[Vv]irtual[Mm][Ii][Dd][Ii]*.dll
+*[Vv]irtual[Mm][Ii][Dd][Ii]*.sys
+*[Vv]irtual[Mm][Ii][Dd][Ii]*.inf
+*[Vv]irtual[Mm][Ii][Dd][Ii]*.cat
+*[Vv]irtual[Mm][Ii][Dd][Ii]*.lib
+*[Vv]irtual[Mm][Ii][Dd][Ii]*.h
+loopMIDISetup*

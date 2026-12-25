@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inpulse 500 Bridge Rekordbox – Guide</title>
+<style>
+  :root { color-scheme: light dark; --bg:#fff; --fg:#1d2330; --muted:#566074; --line:#d5dae3; --card:#f4f6fa; --accent:#0b57d0; --warn:#fff3cd; --warnfg:#5c4400; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14171d; --fg:#e6e9ef; --muted:#a3adbf; --line:#363c49; --card:#1d222b; --accent:#8ab4ff; --warn:#3b3112; --warnfg:#f3deaa; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 52rem; margin: 0 auto; padding: 1.5rem 1.2rem 4rem; }
+  h1 { font-size: 2rem; margin: .2rem 0 .3rem; }
+  h2 { font-size: 1.5rem; margin: 2.6rem 0 .6rem; padding-top: .6rem; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.15rem; margin: 1.6rem 0 .4rem; }
+  a { color: var(--accent); }
+  nav { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: .8rem 1.2rem; margin: 1.2rem 0; }
+  nav ol { margin: .3rem 0; padding-left: 1.4rem; columns: 2; column-gap: 2rem; }
+  @media (max-width: 600px) { nav ol { columns: 1; } }
+  table { border-collapse: collapse; width: 100%; margin: .8rem 0 1.2rem; font-size: .95rem; }
+  th, td { border: 1px solid var(--line); padding: .45rem .6rem; text-align: left; vertical-align: top; }
+  th { background: var(--card); }
+  code, kbd { background: var(--card); border: 1px solid var(--line); border-radius: 5px; padding: .05rem .35rem; font-family: Consolas, monospace; font-size: .92em; }
+  .hinweis { background: var(--warn); color: var(--warnfg); border-radius: 8px; padding: .7rem 1rem; margin: 1rem 0; }
+  figure { margin: 1.1rem 0 1.4rem; }
+  figure svg, figure img { display: block; width: 100%; height: auto; border-radius: 12px; }
+  figure img { border: 1px solid var(--line); }
+  figure img.schmal { width: auto; max-width: 100%; margin: 0 auto; }
+  figure svg text { font-family: "Segoe UI", system-ui, sans-serif; }
+  figcaption { color: var(--muted); font-size: .92rem; margin-top: .45rem; text-align: center; }
+  .karten { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .8rem; padding: 0; list-style: none; }
+  .karten li { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: .8rem 1rem; margin: 0; }
+  .karten strong { display: block; margin-bottom: .2rem; }
+  @media print { figure, .karten li { break-inside: avoid; } }
+  .klein { color: var(--muted); font-size: .92rem; }
+  li { margin: .25rem 0; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Inpulse 500 Bridge Rekordbox – Guide</h1>
+<p><em>Unofficial project, not made by or connected to Hercules or AlphaTheta/Pioneer DJ.</em><br>
+<em lang="de">Inoffizielles Projekt, nicht von Hercules oder AlphaTheta/Pioneer DJ und nicht mit ihnen verbunden.</em></p>
+<p class="klein">For the Hercules DJControl Inpulse 500 with Rekordbox 7.3.0 on Windows 10 and 11. This file works without internet. · <a href="ANLEITUNG.html" lang="de">Deutsche Version: ANLEITUNG.html</a></p>
+
+<h2 id="kurz">Quick start</h2>
+<p>Inpulse 500 Bridge Rekordbox connects the Hercules DJControl Inpulse 500 to Rekordbox. You do steps 1 to 6 only once. They take about 15 minutes.</p>
+
+<h3>1. Download and unpack</h3>
+<ol>
+  <li>Download the file <code>Inpulse-500-Bridge-Rekordbox-….zip</code> from the release page of the project.</li>
+  <li>Right-click the file and choose <strong>Extract All…</strong></li>
+  <li>Put the folder <strong>Inpulse 500 Bridge Rekordbox</strong> where it can stay, for example into Documents.</li>
+</ol>
+<div class="hinweis">Do not start the program inside the ZIP file. It needs all files of the folder.</div>
+<figure id="bild1">
+<svg viewBox="0 0 800 384" role="img" aria-label="Folder with the exe file"><rect x="0" y="0" width="800" height="384" rx="12" fill="#17171a"/><text x="30" y="40" font-size="18" fill="#f5f5f6" text-anchor="start" font-weight="700">Inpulse 500 Bridge Rekordbox</text><rect x="34" y="68" width="22" height="16" rx="3" fill="#ffd277"/><text x="72" y="82" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">_internal</text><rect x="34" y="102" width="22" height="16" rx="3" fill="#ffd277"/><text x="72" y="116" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">docs</text><rect x="34" y="136" width="22" height="16" rx="3" fill="#ffd277"/><text x="72" y="150" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">licenses</text><rect x="34" y="170" width="22" height="16" rx="3" fill="#ffd277"/><text x="72" y="184" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">mappings</text><rect x="34" y="204" width="22" height="16" rx="3" fill="#ffd277"/><text x="72" y="218" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">stored-colors</text><rect x="37" y="236" width="16" height="20" rx="2" fill="#cfd3dc"/><text x="72" y="252" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">ANLEITUNG.html</text><rect x="37" y="270" width="16" height="20" rx="2" fill="#cfd3dc"/><text x="72" y="286" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">GUIDE.html</text><rect x="20" y="298" width="760" height="32" rx="6" fill="#3a3020" stroke="#ffb454" stroke-width="2"/><circle cx="45" cy="314" r="9" fill="#17171a" stroke="#ffb454" stroke-width="4"/><text x="72" y="320" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="700">Inpulse 500 Bridge Rekordbox.exe</text><text x="760" y="320" font-size="16" fill="#ffb454" text-anchor="end" font-weight="700">Double-click here</text><rect x="37" y="338" width="16" height="20" rx="2" fill="#cfd3dc"/><text x="72" y="354" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">README.txt</text></svg>
+<figcaption>The unpacked folder</figcaption></figure>
+
+<h3>2. Start the program</h3>
+<ol>
+  <li>Open the folder and double-click <strong>Inpulse 500 Bridge Rekordbox.exe</strong>.</li>
+  <li>At the first start Windows may say “Windows protected your PC” and “Unknown publisher”. Click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+</ol>
+<p>Windows shows this for every program without a paid signature. Only click on it if you have downloaded the program from the page of the project.</p>
+<figure id="bild2">
+<svg viewBox="0 0 800 170" role="img" aria-label="Two clicks in the Windows warning"><rect x="0" y="0" width="800" height="170" rx="12" fill="#17171a"/><rect x="20" y="20" width="365" height="130" rx="10" fill="#1f4f8f"/><circle cx="56" cy="58" r="18" fill="#ffb454"/><text x="56" y="64" font-size="18" fill="#111" text-anchor="middle" font-weight="700">1</text><rect x="90" y="36" width="270" height="46" rx="4" fill="none"/><text x="225" y="65" font-size="19" fill="#f5f5f6" text-anchor="middle" font-weight="700">More info</text><path d="M180 72H270" stroke="#f5f5f6" stroke-width="1.5"/><text x="202" y="125" font-size="16" fill="#dbe7fb" text-anchor="middle" font-weight="400">click this text in the window</text><rect x="415" y="20" width="365" height="130" rx="10" fill="#1f4f8f"/><circle cx="451" cy="58" r="18" fill="#ffb454"/><text x="451" y="64" font-size="18" fill="#111" text-anchor="middle" font-weight="700">2</text><rect x="485" y="36" width="270" height="46" rx="4" fill="#e8eefc"/><text x="620" y="65" font-size="19" fill="#123" text-anchor="middle" font-weight="700">Run anyway</text><text x="597" y="125" font-size="16" fill="#dbe7fb" text-anchor="middle" font-weight="400">press this button at the bottom</text></svg>
+<figcaption>Drawing: the two clicks in the Windows warning</figcaption></figure>
+<p>The window is called “Inpulse 500 Bridge Rekordbox”. It opens in English. You can switch to German in the tab <strong>Setup</strong>, under <strong>Language</strong>.</p>
+
+<h3>3. Drivers and controller</h3>
+<p>The tab <strong>Setup</strong> has a list. A green tick means done. Next to a red cross is the button that helps.</p>
+<ol>
+  <li><strong>Hercules driver:</strong> press <strong>Download the Hercules driver</strong>. The page of Hercules opens. Install the driver from there.</li>
+  <li><strong>loopMIDI:</strong> press <strong>Install loopMIDI</strong> and click through the installation. loopMIDI is free and comes from Tobias Erichsen. You do not have to set anything in it, and it does not have to run.</li>
+  <li><strong>Controller:</strong> plug in the Hercules (USB and power).</li>
+  <li><strong>Rekordbox:</strong> it should say “7.3.0 found, supported” or “7.2.14 found, all extras are on”. Another version works too, only a few extras are off (<a href="#version">section 8</a>).</li>
+</ol>
+<figure id="bild3"><img src="docs/bilder/setup-en.png" width="956" height="820" alt="The tab Setup: everything is green">
+<figcaption>The tab Setup: everything is green</figcaption></figure>
+
+<h3 id="mapping">4. Import the mapping</h3>
+<p>The mapping tells Rekordbox which button does what. In the line <strong>Mapping</strong> press <strong>How to</strong>. The window then shows these steps with buttons:</p>
+<ol>
+  <li>Close Rekordbox. Press <strong>Start the bridge</strong> and wait for “Bridge running”.</li>
+  <li>Press <strong>Open Rekordbox</strong>. Rekordbox asks for an audio driver for the DDJ-SX: click <strong>Skip</strong>, then <strong>OK</strong>. Do not install anything.</li>
+  <li>Rekordbox must be in <strong>PERFORMANCE</strong> mode (top left). Click <strong>MIDI</strong> at the top right. Choose the device <strong>Inpulse 500 Bridge Rekordbox</strong>. Do not take “DJControl Inpulse 500”. Click <strong>Import</strong>.</li>
+  <li>In this program press <strong>Copy the file path</strong>. In the import window of Rekordbox click into the field for the file name, press <kbd>Ctrl</kbd>+<kbd>V</kbd> and then <strong>Open</strong>.</li>
+  <li>Save. Close Rekordbox, then press <strong>Stop</strong> in this program.</li>
+</ol>
+<p>The line Mapping now has a green tick, and “All done, you can start” is at the top.</p>
+<figure id="bild4"><img src="docs/bilder/mapping-en.png" width="890" height="363" alt="The five steps in the window, with buttons">
+<figcaption>The five steps in the window, with buttons</figcaption></figure>
+<figure id="bild5"><img src="docs/bilder/driver-en.png" width="418" height="365" alt="The program reminds you of this before Rekordbox opens" class="schmal">
+<figcaption>The program reminds you of this before Rekordbox opens</figcaption></figure>
+
+<h3 id="start">5. Start in the right order</h3>
+<p>It is the same every time:</p>
+<ol>
+  <li>Rekordbox is closed.</li>
+  <li>Open Inpulse 500 Bridge Rekordbox, press <strong>Start</strong> and wait until the tile Bridge says “Running”.</li>
+  <li>Open Rekordbox. At the question for the DDJ-SX driver click <strong>Skip</strong> and <strong>OK</strong> again.</li>
+</ol>
+
+<figure id="reihenfolge">
+<svg viewBox="0 0 800 130" role="img" aria-label="First this program, then Rekordbox"><rect x="0" y="0" width="800" height="130" rx="12" fill="#17171a"/><rect x="20" y="20" width="236" height="90" rx="12" fill="#26262b" stroke="#ffb454" stroke-width="2"/><text x="138" y="58" font-size="19" fill="#f5f5f6" text-anchor="middle" font-weight="700">1. This program</text><text x="138" y="88" font-size="17" fill="#a9a9b3" text-anchor="middle" font-weight="400">press Start</text><path d="M258 65L270.0 65.0" stroke="#f5f5f6" stroke-width="4" fill="none"/><polygon points="280,65 267.4,58.9 267.4,71.1" fill="#f5f5f6"/><rect x="282" y="20" width="236" height="90" rx="12" fill="#26262b" stroke="#3ddc84" stroke-width="2"/><text x="400" y="58" font-size="19" fill="#f5f5f6" text-anchor="middle" font-weight="700">2. Wait</text><text x="400" y="88" font-size="17" fill="#a9a9b3" text-anchor="middle" font-weight="400">Bridge: “Running”</text><path d="M520 65L532.0 65.0" stroke="#f5f5f6" stroke-width="4" fill="none"/><polygon points="542,65 529.4,58.9 529.4,71.1" fill="#f5f5f6"/><rect x="544" y="20" width="236" height="90" rx="12" fill="#26262b" stroke="#4d8dff" stroke-width="2"/><text x="662" y="58" font-size="19" fill="#f5f5f6" text-anchor="middle" font-weight="700">3. Rekordbox</text><text x="662" y="88" font-size="17" fill="#a9a9b3" text-anchor="middle" font-weight="400">open it only now</text></svg>
+<figcaption>First this program, then Rekordbox</figcaption></figure>
+
+<h3 id="rbsettings">6. Two settings in Rekordbox</h3>
+<ol>
+  <li id="cuejog"><strong>Jog wheel:</strong> open <strong>Preferences → Controller → Deck</strong>. In the part <strong>JOG</strong>, <strong>remove the tick</strong> at “After turning on the cue button and spinning the jog, the track returns to the cue point and pause.” With the tick, the track jumps back when you scratch.</li>
+  <li><strong>Sound:</strong> open <strong>Preferences → Audio</strong>. Choose <strong>DJControl Inpulse 500 ASIO</strong> as the device. All values are in <a href="#audio">section 2.1</a>.</li>
+</ol>
+<figure id="bild6">
+<svg viewBox="0 0 800 168" role="img" aria-label="The tick at JOG is removed"><rect x="0" y="0" width="800" height="168" rx="12" fill="#17171a"/><text x="30" y="42" font-size="19" fill="#ffb454" text-anchor="start" font-weight="700">Preferences  →  Controller  →  Deck  →  JOG</text><rect x="20" y="62" width="760" height="86" rx="10" fill="#26262b"/><rect x="42" y="92" width="26" height="26" rx="4" fill="#17171a" stroke="#f5f5f6" stroke-width="2"/><text x="88" y="100" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">After turning on the cue button and spinning the jog,</text><text x="88" y="126" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">the track returns to the cue point and pause.</text><text x="764" y="140" font-size="16" fill="#3ddc84" text-anchor="end" font-weight="700">Box empty = correct</text></svg>
+<figcaption>Drawing: this is how it must be set</figcaption></figure>
+<p><strong>That is all. Load a track and play.</strong></p>
+
+<nav aria-label="Contents">
+<strong>More in detail</strong>
+<ol start="0">
+  <li style="list-style:none"><a href="#besonderes">What is special</a></li>
+  <li value="1"><a href="#fenster">The window</a></li>
+  <li><a href="#einrichten">Sound and volume</a></li>
+  <li><a href="#bedienung">Buttons and jog wheels</a></li>
+  <li><a href="#pads">Pads</a></li>
+  <li><a href="#guide">Beatmatch Guide</a></li>
+  <li><a href="#lichter">Lights</a></li>
+  <li><a href="#probleme">When something does not work</a></li>
+  <li><a href="#version">Rekordbox version</a></li>
+  <li><a href="#entfernen">Update and remove</a></li>
+  <li><a href="#herkunft">Origin and license</a></li>
+</ol>
+</nav>
+
+<h3 id="voraussetzungen">What you need</h3>
+<ul>
+  <li>Windows 10 (version 1803 or newer) or Windows 11, 64 bit</li>
+  <li>Rekordbox <strong>7.3.0</strong> or <strong>7.2.14</strong>. Other versions work too, without a few extras, see <a href="#version">section 8</a>.</li>
+  <li>A Rekordbox plan: new users get a 30-day trial. After that you need at least the <strong>Core plan</strong> to use the Hercules.</li>
+  <li>Internet for downloading the two drivers</li>
+</ul>
+
+<h2 id="besonderes">What is special about this program</h2>
+<ul class="karten">
+  <li><a href="#pads"><strong>Pads the way you like</strong></a>14 pad groups, free to place on eight positions per deck. You can change them while music plays.</li>
+  <li><a href="#blaettern"><strong>More than eight pads</strong></a>Press the same button again: 16 hot cues, 16 pad effects per group, 4 sampler pages. The Rekordbox screen scrolls along.</li>
+  <li><a href="#profile"><strong>Your own profiles</strong></a>Save several layouts, switch with one click and share them as a file. A layout in the style of the DDJ-FLX4 is included.</li>
+  <li><a href="#lichter"><strong>Ring in time</strong></a>The ring around the browser knob flashes to the beat of the master deck. The first beat is red.</li>
+  <li><a href="#guide"><strong>Beatmatch Guide with Rekordbox</strong></a>The lights on the Hercules show which deck is too fast or too slow.</li>
+  <li><a href="#trackende"><strong>Warning at the end of the track</strong></a>The deck number blinks from 30 seconds before the end, faster from 10 seconds.</li>
+  <li><a href="#gutzuwissen"><strong>Pad colors from Rekordbox</strong></a>Hot cues and samples light up in your colors.</li>
+  <li><a href="#neuegruppen"><strong>Stems, Memory Cue, Active Censor</strong></a>Mute the vocals, set bookmarks or put an effect on a word, all on the pads.</li>
+  <li><a href="#spulen"><strong>Fast winding</strong></a>SHIFT and jog wheel: turning slowly gives small jumps, turning fast up to 24 seconds.</li>
+  <li><a href="#probleme"><strong>Cable out? No problem</strong></a>After plugging in again the Hercules connects by itself and takes over the positions of the knobs.</li>
+</ul>
+
+<h2 id="fenster">1. The window</h2>
+<ul>
+  <li><strong>Three tiles</strong> at the top show Hercules, Bridge and Rekordbox. If something is wrong, a line below says what helps. The <strong>bridge</strong> is the part of the program that works in the background.</li>
+  <li><strong>Start</strong> switches the bridge on. The same button is then called <strong>Stop</strong>.</li>
+  <li><strong>Guide</strong> opens this file.</li>
+  <li><strong>Tabs:</strong> <em>Pads</em> (section 4), <em>Jog wheel</em> (section 3), <em>Log</em> (messages and error report) and <em>Setup</em>.</li>
+  <li>Everything is saved at once. There is no Save button.</li>
+</ul>
+<h3>Stopping</h3>
+<p>Close Rekordbox first, then press <strong>Stop</strong> or close the window. All lights on the Hercules go out. The program never closes Rekordbox. If Rekordbox is still running, the window asks first.</p>
+<h3>Switches in the tab Setup</h3>
+<ul>
+  <li><strong>Open Rekordbox right away:</strong> The program opens Rekordbox as soon as the bridge is ready.</li>
+  <li><strong>Start with Windows:</strong> The program starts small, as an icon next to the clock. The bridge starts when the Hercules is there. With this switch on, the X of the window only makes it small. To quit, right-click the icon and choose <strong>Quit</strong>.</li>
+</ul>
+<h3 id="rekordbox-wahl">Several Rekordbox versions</h3>
+<p>In the line Rekordbox you choose which one the program opens. <strong>Automatic</strong> takes the newest. If yours is missing, press <strong>Choose …</strong> and pick the file <code>rekordbox.exe</code>, or paste the path and press <strong>Use</strong>. <strong>Remove from list</strong> only removes the entry, never a file.</p>
+
+<h2 id="einrichten">2. Sound and volume</h2>
+<h3 id="audio">2.1 Audio</h3>
+<p>In Rekordbox under <strong>Preferences → Audio</strong>:</p>
+<table>
+  <tr><th>Setting</th><th>Value</th></tr>
+  <tr><td>Audio device</td><td><strong>DJControl Inpulse 500 ASIO</strong></td></tr>
+  <tr><td>Sample Rate</td><td>44100 Hz</td></tr>
+  <tr><td>Buffer size</td><td>128. If it crackles, take 256.</td></tr>
+  <tr><td>Mixer Mode</td><td>Internal</td></tr>
+  <tr><td>Inputs</td><td>leave empty</td></tr>
+  <tr><td>Master</td><td>Output 1/2</td></tr>
+  <tr><td>Headphones</td><td>Output 3/4</td></tr>
+</table>
+<h3>2.2 Speakers and headphones</h3>
+<figure id="bild7">
+<svg viewBox="0 0 800 230" role="img" aria-label="Speakers and headphones at the Hercules"><rect x="0" y="0" width="800" height="230" rx="12" fill="#17171a"/><rect x="300" y="60" width="200" height="110" rx="14" fill="#26262b" stroke="#ffb454" stroke-width="2"/><text x="400" y="110" font-size="22" fill="#f5f5f6" text-anchor="middle" font-weight="700">Hercules</text><text x="400" y="138" font-size="17" fill="#a9a9b3" text-anchor="middle" font-weight="400">Inpulse 500</text><rect x="20" y="75" width="170" height="80" rx="10" fill="#26262b"/><text x="105" y="122" font-size="22" fill="#f5f5f6" text-anchor="middle" font-weight="700">PC</text><path d="M190 115L288.0 115.0" stroke="#ffb454" stroke-width="4" fill="none"/><polygon points="298,115 285.4,108.9 285.4,121.1" fill="#ffb454"/><text x="244" y="102" font-size="15" fill="#a9a9b3" text-anchor="middle" font-weight="400">USB</text><rect x="610" y="20" width="170" height="80" rx="10" fill="#26262b"/><text x="695" y="67" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">Speakers</text><path d="M502 95L598.5 65.0" stroke="#ffb454" stroke-width="4" fill="none"/><polygon points="608,62 594.2,59.9 597.8,71.6" fill="#ffb454"/><text x="545" y="56" font-size="14" fill="#a9a9b3" text-anchor="middle" font-weight="400">MASTER OUT</text><rect x="610" y="130" width="170" height="80" rx="10" fill="#26262b"/><text x="695" y="177" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">Headphones</text><path d="M502 135L598.5 165.0" stroke="#ffb454" stroke-width="4" fill="none"/><polygon points="608,168 597.8,158.4 594.2,170.1" fill="#ffb454"/></svg>
+<figcaption>Speakers and headphones belong to the Hercules</figcaption></figure>
+<ul>
+  <li>Connect the speakers to <strong>MASTER OUT on the Hercules</strong>, not to the PC. Otherwise speakers and headphones are not in time.</li>
+  <li>In Rekordbox turn the <strong>headphone MIX all the way left to CUE</strong>. You mix on the Hercules.</li>
+  <li>In Rekordbox turn the <strong>master all the way up</strong>. You control the volume on the Hercules.</li>
+</ul>
+<h3 id="lautstaerke">2.3 Setting the volume</h3>
+<ol>
+  <li>In Rekordbox open <strong>Preferences → Controller → Mixer</strong>. Set the <strong>Headroom</strong> to <strong>-3 dB</strong>. The usual -9 dB is quiet. Leave <strong>Auto Gain</strong> on.</li>
+  <li>Load a loud track and open the channel fader.</li>
+  <li>Turn down the <strong>gain knob (TRIM)</strong> on the Hercules until red only flashes briefly. That is at about 11 o'clock.</li>
+  <li>Do the same for the second deck.</li>
+</ol>
+<p>If the meter in Rekordbox stays red, take a lower Headroom. The meter on the Hercules shows the single decks, not the master.</p>
+
+<h2 id="bedienung">3. Buttons and jog wheels</h2>
+<p>“SHIFT” means: hold the SHIFT button of this deck.</p>
+<figure id="jogzonen">
+<svg viewBox="0 0 800 340" role="img" aria-label="Top and edge of the jog wheel"><rect x="0" y="0" width="800" height="340" rx="12" fill="#17171a"/><circle cx="200" cy="170" r="140" fill="#26262b" stroke="#4d8dff" stroke-width="22"/><circle cx="200" cy="170" r="104" fill="#34343b" stroke="#ffb454" stroke-width="3"/><text x="200" y="165" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">Top</text><text x="200" y="191" font-size="18" fill="#ffb454" text-anchor="middle" font-weight="400">Scratch</text><path d="M318 72L420.1 61.1" stroke="#4d8dff" stroke-width="4" fill="none"/><polygon points="430,60 416.8,55.3 418.1,67.4" fill="#4d8dff"/><text x="442" y="58" font-size="20" fill="#4d8dff" text-anchor="start" font-weight="700">Edge</text><text x="442" y="84" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">change the tempo briefly (nudge)</text><path d="M306 170L420.0 170.0" stroke="#ffb454" stroke-width="4" fill="none"/><polygon points="430,170 417.4,163.9 417.4,176.1" fill="#ffb454"/><text x="442" y="160" font-size="20" fill="#ffb454" text-anchor="start" font-weight="700">Top, vinyl on</text><text x="442" y="186" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">scratch</text><rect x="430" y="226" width="86" height="40" rx="8" fill="#44444d"/><text x="473" y="252" font-size="17" fill="#f5f5f6" text-anchor="middle" font-weight="700">SHIFT</text><text x="530" y="243" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">+ top: wind</text><text x="530" y="269" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">+ edge: move finely</text></svg>
+<figcaption>The top and the edge do different things</figcaption></figure>
+<table>
+  <tr><th>Area</th><th>Control</th><th>Effect in Rekordbox</th></tr>
+  <tr><td rowspan="3">Jog wheels</td><td>Touch and turn the top (vinyl on)</td><td>Scratch</td></tr>
+  <tr><td>Turn the edge</td><td>Change the tempo briefly (pitch bend)</td></tr>
+  <tr><td>SHIFT + top or edge</td><td>Wind through the track, or move finely</td></tr>
+  <tr><td>Vinyl</td><td>VINYL button</td><td>Vinyl mode on/off. Without it the top does not scratch.</td></tr>
+  <tr><td rowspan="5">Transport</td><td>PLAY/PAUSE</td><td>Play / pause</td></tr>
+  <tr><td>CUE</td><td>Cue point</td></tr>
+  <tr><td>SHIFT + CUE</td><td>To the start of the track</td></tr>
+  <tr><td>SYNC</td><td>Switch sync on</td></tr>
+  <tr><td>SHIFT + SYNC</td><td>Make this deck the master</td></tr>
+  <tr><td rowspan="5">Loops and functions</td><td>SLIP</td><td>Slip mode (SHIFT: Slip Reverse)</td></tr>
+  <tr><td>QUANTIZE</td><td>Quantize on/off</td></tr>
+  <tr><td>SHIFT + QUANTIZE</td><td>Master Tempo (key lock)</td></tr>
+  <tr><td>Loop IN / Loop OUT</td><td>Set loop start / end (SHIFT: restart the loop, or reloop/exit)</td></tr>
+  <tr><td>Loop knob</td><td>Turn: halve or double the loop. Press: automatic loop.</td></tr>
+  <tr><td rowspan="2">Effects</td><td>FX buttons 1 and 2</td><td>Effect on/off (SHIFT: choose the effect)</td></tr>
+  <tr><td>FX buttons 3 and 4</td><td>Give the effect unit to a deck (SHIFT: to the other deck)</td></tr>
+  <tr><td>Mixer</td><td>Faders, gain, EQ, filter, crossfader</td><td>As labeled. The switch changes the curve of the crossfader.</td></tr>
+  <tr><td rowspan="4">Browser</td><td>Turn the browser knob</td><td>Scroll through the list (SHIFT: zoom the waveform)</td></tr>
+  <tr><td>Press the browser knob</td><td>“Forward” in Rekordbox</td></tr>
+  <tr><td>LOAD 1 / LOAD 2</td><td>Load the track into deck 1 / 2</td></tr>
+  <tr><td>SHIFT + LOAD</td><td>Sort the list (deck 1: BPM, deck 2: title)</td></tr>
+  <tr><td>Headphones</td><td>CUE buttons of the decks and of the master</td><td>Listen in the headphones</td></tr>
+</table>
+<p>Master volume, headphone volume and the cue/master mix work inside the Hercules. The knobs in Rekordbox do not move with them.</p>
+<p>When Rekordbox starts, the program takes over the positions of all faders and knobs. If one is wrong, move it a little.</p>
+<h3 id="spulen">Winding speed and nudging</h3>
+<p>The tab <strong>Jog wheel</strong> has two sliders. 100 percent is the default. Neither changes scratching.</p>
+<ul>
+  <li><strong>Winding with SHIFT + platter top:</strong> turning slowly gives small jumps, turning faster gives large ones. A higher value brings the large jumps earlier.</li>
+  <li><strong>Nudge at the edge:</strong> how strongly turning the edge changes the tempo.</li>
+</ul>
+
+<figure id="jogreiter"><img src="docs/bilder/jogwheel-en.png" width="956" height="680" alt="The tab Jog wheel">
+<figcaption>The tab Jog wheel</figcaption></figure>
+
+<h2 id="pads">4. Pads</h2>
+<p>Each deck has eight pads and four mode buttons. Each button has two places: normal, and with SHIFT held. In the tab <strong>Pads</strong> you choose which pad group sits on which place. It applies to both decks and works at once. This is the default:</p>
+<table>
+  <tr><th>Button</th><th>Without SHIFT</th><th>With SHIFT</th></tr>
+  <tr><td>HOT CUE</td><td>Hot Cue</td><td>Slicer Loop</td></tr>
+  <tr><td>LOOP</td><td>Pad FX 1</td><td>Pad FX 2</td></tr>
+  <tr><td>SLICER</td><td>Beat Jump</td><td>Slicer</td></tr>
+  <tr><td>SAMPLER</td><td>Sampler</td><td>Sampler</td></tr>
+</table>
+<figure id="bild8"><img src="docs/bilder/pads-en.png" width="956" height="718" alt="The tab Pads: the orange frame shows the button you have just pressed">
+<figcaption>The tab Pads: the orange frame shows the button you have just pressed</figcaption></figure>
+<h3 id="neuegruppen">What the groups do</h3>
+<table>
+  <tr><th>Group</th><th>Pads</th><th>SHIFT + Pad</th></tr>
+  <tr><td>Hot Cue</td><td>Set a hot cue or jump to it</td><td>Delete the hot cue</td></tr>
+  <tr><td>Pad FX 1, Pad FX 2</td><td>Effect as long as you hold the pad</td><td>The lower 8 effects</td></tr>
+  <tr><td>Beat Jump</td><td>Jump by beats, see below</td><td>–</td></tr>
+  <tr><td>Sampler</td><td>Start the sample</td><td>Stop the sample</td></tr>
+  <tr><td>Slicer, Slicer Loop</td><td>Slicer of Rekordbox</td><td>Slicer: pads 5 and 6 move the range</td></tr>
+  <tr><td>Beat Loop 1</td><td>Short loops, 1/64 to 2 beats (green)</td><td>Long loops, 4 to 512 beats</td></tr>
+  <tr><td>Beat Loop 2</td><td>Long loops, 4 to 512 beats (blue)</td><td>Short loops</td></tr>
+  <tr><td>Keyboard</td><td>Play a hot cue at eight pitches. First choose a hot cue in Rekordbox.</td><td>Eight more</td></tr>
+  <tr><td>Key Shift</td><td>Change the key in eight steps</td><td>Eight more</td></tr>
+  <tr><td>Stems</td><td>Pads 1 to 4: vocals, instruments, bass, drums on/off. Pads 5 to 8: effect on them (both decks).</td><td>Effect row</td></tr>
+  <tr><td>Memory Cue</td><td>Pad 1 back, pad 2 forward, pad 3 save, pad 4 delete</td><td>the same</td></tr>
+  <tr><td>Active Censor</td><td>Pads 1 to 4: effect. 5 IN, 6 OUT, 7 CLEAR, 8 ON/OFF</td><td>the same</td></tr>
+</table>
+<figure id="beatloop">
+<svg viewBox="0 0 800 196" role="img" aria-label="Beat Loop"><rect x="0" y="0" width="800" height="196" rx="12" fill="#17171a"/><text x="30" y="40" font-size="18" fill="#3ddc84" text-anchor="start" font-weight="700">Beat Loop 1</text><rect x="30" y="56" width="78" height="56" rx="8" fill="#3ddc84"/><text x="69.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">1/64</text><rect x="118" y="56" width="78" height="56" rx="8" fill="#3ddc84"/><text x="157.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">1/32</text><rect x="206" y="56" width="78" height="56" rx="8" fill="#3ddc84"/><text x="245.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">1/16</text><rect x="294" y="56" width="78" height="56" rx="8" fill="#3ddc84"/><text x="333.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">1/8</text><rect x="30" y="122" width="78" height="56" rx="8" fill="#3ddc84"/><text x="69.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">1/4</text><rect x="118" y="122" width="78" height="56" rx="8" fill="#3ddc84"/><text x="157.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">1/2</text><rect x="206" y="122" width="78" height="56" rx="8" fill="#3ddc84"/><text x="245.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">1</text><rect x="294" y="122" width="78" height="56" rx="8" fill="#3ddc84"/><text x="333.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">2</text><text x="420" y="40" font-size="18" fill="#4d8dff" text-anchor="start" font-weight="700">Beat Loop 2</text><rect x="420" y="56" width="78" height="56" rx="8" fill="#4d8dff"/><text x="459.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">4</text><rect x="508" y="56" width="78" height="56" rx="8" fill="#4d8dff"/><text x="547.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">8</text><rect x="596" y="56" width="78" height="56" rx="8" fill="#4d8dff"/><text x="635.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">16</text><rect x="684" y="56" width="78" height="56" rx="8" fill="#4d8dff"/><text x="723.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">32</text><rect x="420" y="122" width="78" height="56" rx="8" fill="#4d8dff"/><text x="459.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">64</text><rect x="508" y="122" width="78" height="56" rx="8" fill="#4d8dff"/><text x="547.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">128</text><rect x="596" y="122" width="78" height="56" rx="8" fill="#4d8dff"/><text x="635.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">256</text><rect x="684" y="122" width="78" height="56" rx="8" fill="#4d8dff"/><text x="723.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">512</text></svg>
+<figcaption>Beat Loop: green are short loops, blue are long ones (in beats)</figcaption></figure>
+<figure id="stems">
+<svg viewBox="0 0 800 170" role="img" aria-label="Stems"><rect x="0" y="0" width="800" height="170" rx="12" fill="#17171a"/><rect x="30" y="24" width="100" height="56" rx="8" fill="#3ddc84"/><text x="80.0" y="58.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">Vocal</text><rect x="140" y="24" width="100" height="56" rx="8" fill="#ff4d4d"/><text x="190.0" y="58.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">Inst.</text><rect x="250" y="24" width="100" height="56" rx="8" fill="#ff6ec7"/><text x="300.0" y="58.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">Bass</text><rect x="360" y="24" width="100" height="56" rx="8" fill="#8f7bff"/><text x="410.0" y="58.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">Drums</text><rect x="30" y="90" width="100" height="56" rx="8" fill="#3ddc84"/><text x="80.0" y="124.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">FX</text><rect x="140" y="90" width="100" height="56" rx="8" fill="#ff4d4d"/><text x="190.0" y="124.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">FX</text><rect x="250" y="90" width="100" height="56" rx="8" fill="#ff6ec7"/><text x="300.0" y="124.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">FX</text><rect x="360" y="90" width="100" height="56" rx="8" fill="#8f7bff"/><text x="410.0" y="124.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">FX</text><text x="490" y="58" font-size="18" fill="#f5f5f6" text-anchor="start" font-weight="700">Top: part on / off</text><text x="490" y="124" font-size="18" fill="#f5f5f6" text-anchor="start" font-weight="700">Bottom: effect on this part</text></svg>
+<figcaption>Stems: switch vocals, instruments, bass and drums one by one</figcaption></figure>
+<h3 id="blaettern">Pages</h3>
+<p>Some groups have several pages. <strong>Press the same mode button again</strong> to go to the next page. After the last page comes page 1.</p>
+<figure id="seiten">
+<svg viewBox="0 0 800 196" role="img" aria-label="Second page of the hot cues"><rect x="0" y="0" width="800" height="196" rx="12" fill="#17171a"/><text x="30" y="40" font-size="18" fill="#f5f5f6" text-anchor="start" font-weight="700">Page 1</text><rect x="30" y="56" width="72" height="56" rx="8" fill="#3ddc84"/><text x="66.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">A</text><rect x="112" y="56" width="72" height="56" rx="8" fill="#ff9f43"/><text x="148.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">B</text><rect x="194" y="56" width="72" height="56" rx="8" fill="#ff4d4d"/><text x="230.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">C</text><rect x="276" y="56" width="72" height="56" rx="8" fill="#4d8dff"/><text x="312.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">D</text><rect x="30" y="122" width="72" height="56" rx="8" fill="#ff6ec7"/><text x="66.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">E</text><rect x="112" y="122" width="72" height="56" rx="8" fill="#8f7bff"/><text x="148.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">F</text><rect x="194" y="122" width="72" height="56" rx="8" fill="#ffd277"/><text x="230.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">G</text><rect x="276" y="122" width="72" height="56" rx="8" fill="#45d9d9"/><text x="312.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">H</text><text x="452" y="40" font-size="18" fill="#f5f5f6" text-anchor="start" font-weight="700">Page 2</text><rect x="452" y="56" width="72" height="56" rx="8" fill="#3ddc84"/><text x="488.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">I</text><rect x="534" y="56" width="72" height="56" rx="8" fill="#ff9f43"/><text x="570.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">J</text><rect x="616" y="56" width="72" height="56" rx="8" fill="#ff4d4d"/><text x="652.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">K</text><rect x="698" y="56" width="72" height="56" rx="8" fill="#4d8dff"/><text x="734.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">L</text><rect x="452" y="122" width="72" height="56" rx="8" fill="#ff6ec7"/><text x="488.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">M</text><rect x="534" y="122" width="72" height="56" rx="8" fill="#8f7bff"/><text x="570.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">N</text><rect x="616" y="122" width="72" height="56" rx="8" fill="#ffd277"/><text x="652.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">O</text><rect x="698" y="122" width="72" height="56" rx="8" fill="#45d9d9"/><text x="734.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">P</text><path d="M355 117L433.0 117.0" stroke="#ffb454" stroke-width="4" fill="none"/><polygon points="443,117 430.4,110.9 430.4,123.1" fill="#ffb454"/><text x="399" y="96" font-size="14" fill="#ffb454" text-anchor="middle" font-weight="700">HOT CUE</text><text x="399" y="146" font-size="14" fill="#a9a9b3" text-anchor="middle" font-weight="400">again</text></svg>
+<figcaption>The same mode button again: A to H becomes I to P (example colors)</figcaption></figure>
+<table>
+  <tr><th>Group</th><th>Pages</th></tr>
+  <tr><td>Hot Cue</td><td>2: A to H and I to P</td></tr>
+  <tr><td>Pad FX 1, Pad FX 2</td><td>2: effects 1 to 8 and 9 to 16</td></tr>
+  <tr><td>Beat Loop</td><td>2: green = short, blue = long</td></tr>
+  <tr><td>Sampler</td><td>4, the same page for both decks</td></tr>
+  <tr><td>Key Shift</td><td>4</td></tr>
+  <tr><td>Keyboard</td><td>5</td></tr>
+  <tr><td>Beat Jump</td><td>9</td></tr>
+</table>
+<p>Two switches in the tab Pads under <strong>Pages</strong>:</p>
+<ul>
+  <li><strong>Next page with the same mode button:</strong> turns changing pages on or off.</li>
+  <li><strong>Rekordbox scrolls along:</strong> the screen shows the same page as the pads.</li>
+</ul>
+<p>If you change the page with the mouse in Keyboard or Key Shift, the program cannot see it. The way back to page 1 then comes too early or too late once.</p>
+<h3 id="profile">Profiles</h3>
+<p>A profile holds your pad groups, the two switches and both jog wheel sliders. <strong>Standard</strong> and <strong>DDJ-FLX4</strong> are fixed. If you change one of them, you get a copy of your own.</p>
+<ul>
+  <li>Choose a profile in the list. It applies at once.</li>
+  <li><strong>+</strong> makes a new profile from the present settings.</li>
+  <li><strong>•••</strong> renames, deletes, exports or imports a profile.</li>
+</ul>
+<h3 id="memorycue">Using Memory Cue</h3>
+<p>A memory cue is a bookmark in the track. To set one:</p>
+<ol>
+  <li>Pause the track and turn to the place.</li>
+  <li>Press the <strong>big CUE button</strong> (yellow marker).</li>
+  <li>Press <strong>pad 3</strong> (red marker). The cue point is saved, not the place where the track is.</li>
+</ol>
+<p><strong>Pad 4</strong> deletes the memory cue you are standing on. Rekordbox shows the tab HOT CUE meanwhile. That is correct.</p>
+<h3 id="activecensor">Using Active Censor</h3>
+<p>Active Censor puts an effect on a part of the track, for example on one word. Choose the effect with pads 1 to 4 (Rev Roll, Trans, Echo, V.Brake). While the track plays, press pad 5 at the start and pad 6 at the end. If pad 5 or 6 is bright, you are moving this end. Press it again to finish.</p>
+<h3>Beat Jump: sizes</h3>
+<p>One of the nine pages looks like this. The other pages have other sizes.</p>
+<figure id="beatjump">
+<svg viewBox="0 0 800 170" role="img" aria-label="Beat Jump"><rect x="0" y="0" width="800" height="170" rx="12" fill="#17171a"/><rect x="30" y="24" width="100" height="56" rx="8" fill="#ff9f43"/><text x="80.0" y="58.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">◀ 4</text><rect x="140" y="24" width="100" height="56" rx="8" fill="#ff9f43"/><text x="190.0" y="58.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">4 ▶</text><rect x="250" y="24" width="100" height="56" rx="8" fill="#ff4d4d"/><text x="300.0" y="58.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">◀ 8</text><rect x="360" y="24" width="100" height="56" rx="8" fill="#ff4d4d"/><text x="410.0" y="58.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">8 ▶</text><rect x="30" y="90" width="100" height="56" rx="8" fill="#ff4d4d"/><text x="80.0" y="124.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">◀ 16</text><rect x="140" y="90" width="100" height="56" rx="8" fill="#ff4d4d"/><text x="190.0" y="124.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">16 ▶</text><rect x="250" y="90" width="100" height="56" rx="8" fill="#ff9f43"/><text x="300.0" y="124.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">◀ 32</text><rect x="360" y="90" width="100" height="56" rx="8" fill="#ff9f43"/><text x="410.0" y="124.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">32 ▶</text><text x="490" y="58" font-size="18" fill="#f5f5f6" text-anchor="start" font-weight="700">◀ back   ▶ forward</text><text x="490" y="124" font-size="18" fill="#f5f5f6" text-anchor="start" font-weight="700">Number = beats</text></svg>
+<figcaption>Beat Jump: one of nine pages</figcaption></figure>
+<table>
+  <tr><th>Pad</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr>
+  <tr><td>Jump</td><td>4 back</td><td>4 forward</td><td>8 back</td><td>8 forward</td><td>16 back</td><td>16 forward</td><td>32 back</td><td>32 forward</td></tr>
+</table>
+<h3 id="gutzuwissen">Good to know</h3>
+<ul>
+  <li>Pad colors come from Rekordbox. Bright = active, dim = there but not active, dark = empty.</li>
+  <li>After you change a group in the window, press its mode button once.</li>
+  <li>On the places with SHIFT the mode lamp blinks. The Hercules does that by itself.</li>
+  <li>Hot cues that only play while you hold the pad: in Rekordbox under <strong>Preferences → Controller → Deck</strong>, part <strong>HOT CUE</strong>, tick “During Pause, GATE playback is applied.”</li>
+</ul>
+
+<h2 id="guide">5. Beatmatch Guide</h2>
+<p>The lights show you how to match two tracks. The <strong>Guide button</strong> on the Hercules turns them on (red) and off (dark).</p>
+<figure id="guidebild">
+<svg viewBox="0 0 800 190" role="img" aria-label="Beatmatch Guide"><rect x="0" y="0" width="800" height="190" rx="12" fill="#17171a"/><rect x="20" y="20" width="144" height="150" rx="10" fill="#26262b"/><circle cx="92" cy="64" r="32" fill="#17171a" stroke="#d9d9df" stroke-width="4"/><text x="92" y="71" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">▲</text><text x="92" y="126" font-size="17" fill="#f5f5f6" text-anchor="middle" font-weight="700">Too fast</text><text x="92" y="151" font-size="15" fill="#a9a9b3" text-anchor="middle" font-weight="400">make it slower</text><rect x="174" y="20" width="144" height="150" rx="10" fill="#26262b"/><circle cx="246" cy="64" r="32" fill="#17171a" stroke="#d9d9df" stroke-width="4"/><text x="246" y="71" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">▼</text><text x="246" y="126" font-size="17" fill="#f5f5f6" text-anchor="middle" font-weight="700">Too slow</text><text x="246" y="151" font-size="15" fill="#a9a9b3" text-anchor="middle" font-weight="400">make it faster</text><rect x="328" y="20" width="144" height="150" rx="10" fill="#26262b"/><circle cx="400" cy="64" r="32" fill="#17171a" stroke="#d9d9df" stroke-width="4"/><text x="400" y="71" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">FWD</text><text x="400" y="126" font-size="17" fill="#f5f5f6" text-anchor="middle" font-weight="700">Behind</text><text x="400" y="151" font-size="15" fill="#a9a9b3" text-anchor="middle" font-weight="400">jog forward</text><rect x="482" y="20" width="144" height="150" rx="10" fill="#26262b"/><circle cx="554" cy="64" r="32" fill="#17171a" stroke="#d9d9df" stroke-width="4"/><text x="554" y="71" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">REV</text><text x="554" y="126" font-size="17" fill="#f5f5f6" text-anchor="middle" font-weight="700">Ahead</text><text x="554" y="151" font-size="15" fill="#a9a9b3" text-anchor="middle" font-weight="400">jog backward</text><rect x="636" y="20" width="144" height="150" rx="10" fill="#26262b"/><circle cx="708" cy="64" r="32" fill="#17171a" stroke="#3ddc84" stroke-width="4"/><text x="708" y="71" font-size="20" fill="#3ddc84" text-anchor="middle" font-weight="700">OK</text><text x="708" y="126" font-size="17" fill="#f5f5f6" text-anchor="middle" font-weight="700">It matches</text><text x="708" y="151" font-size="15" fill="#a9a9b3" text-anchor="middle" font-weight="400">do nothing</text></svg>
+<figcaption>Drawing: what the lights at the deck mean</figcaption></figure>
+<ul>
+  <li><strong>Arrow up:</strong> this deck is too fast. Make it slower.</li>
+  <li><strong>Arrow down:</strong> this deck is too slow. Make it faster.</li>
+  <li><strong>FWD:</strong> turn the jog wheel forward. <strong>REV:</strong> turn it backward.</li>
+  <li><strong>Green:</strong> it matches.</li>
+</ul>
+<p>The guide uses the <strong>beat grid</strong> of Rekordbox. If a grid is wrong, it does not sound right even with green. Then correct the grid in Rekordbox.</p>
+
+<h2 id="lichter">6. Lights</h2>
+<figure id="ring">
+<svg viewBox="0 0 800 160" role="img" aria-label="Ring around the browser knob"><rect x="0" y="0" width="800" height="160" rx="12" fill="#17171a"/><circle cx="70" cy="72" r="34" fill="#17171a" stroke="#ff4d4d" stroke-width="12"/><text x="70" y="79" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">1</text><circle cx="190" cy="72" r="34" fill="#17171a" stroke="#4d8dff" stroke-width="12"/><text x="190" y="79" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">2</text><circle cx="310" cy="72" r="34" fill="#17171a" stroke="#4d8dff" stroke-width="12"/><text x="310" y="79" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">3</text><circle cx="430" cy="72" r="34" fill="#17171a" stroke="#4d8dff" stroke-width="12"/><text x="430" y="79" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">4</text><text x="250" y="140" font-size="17" fill="#a9a9b3" text-anchor="middle" font-weight="400">Beat of the master deck</text><circle cx="640" cy="72" r="34" fill="#17171a" stroke="#3ddc84" stroke-width="12"/><text x="640" y="140" font-size="17" fill="#a9a9b3" text-anchor="middle" font-weight="400">short: track loaded</text></svg>
+<figcaption>The ring around the browser knob</figcaption></figure>
+<figure id="trackende">
+<svg viewBox="0 0 800 130" role="img" aria-label="The deck number warns before the end"><rect x="0" y="0" width="800" height="130" rx="12" fill="#17171a"/><rect x="30" y="60" width="740" height="26" rx="4" fill="#3ddc84" fill-opacity=".8"/><rect x="430" y="60" width="220" height="26" rx="0" fill="#ff9f43"/><rect x="650" y="60" width="120" height="26" rx="4" fill="#ff4d4d"/><text x="230" y="48" font-size="17" fill="#f5f5f6" text-anchor="middle" font-weight="400">number is on</text><text x="540" y="48" font-size="17" fill="#ff9f43" text-anchor="middle" font-weight="700">blinks slowly</text><text x="710" y="48" font-size="17" fill="#ff4d4d" text-anchor="middle" font-weight="700">fast</text><text x="430" y="112" font-size="16" fill="#a9a9b3" text-anchor="middle" font-weight="400">30 s</text><text x="650" y="112" font-size="16" fill="#a9a9b3" text-anchor="middle" font-weight="400">10 s</text><text x="770" y="112" font-size="16" fill="#a9a9b3" text-anchor="end" font-weight="400">End</text></svg>
+<figcaption>The deck number warns you before the track ends</figcaption></figure>
+<table>
+  <tr><th>Light</th><th>Meaning</th></tr>
+  <tr><td>Ring around the browser knob</td><td>Follows the beat of the master deck: beat 1 red, beats 2 to 4 blue. Short green: a track was loaded.</td></tr>
+  <tr><td>Deck numbers 1 and 2</td><td>On when the track plays and the fader is open. They blink from 30 seconds before the end, faster from 10 seconds.</td></tr>
+  <tr><td>Quantize, Vinyl, Play, CUE, SYNC</td><td>Show the state in Rekordbox.</td></tr>
+</table>
+
+<h2 id="probleme">7. When something does not work</h2>
+<table>
+  <tr><th>Problem</th><th>Solution</th></tr>
+  <tr><td>Nothing reacts in Rekordbox</td><td>Rekordbox was started before the bridge. Close Rekordbox, press <strong>Start</strong> in this program, wait for “Running”, open Rekordbox again.</td></tr>
+  <tr><td>Tempo fader, deck numbers, Quantize or some pad groups do nothing</td><td>The mapping is missing. Import it: <a href="#mapping">step 4</a>. The line Mapping in the tab Setup must have a green tick.</td></tr>
+  <tr><td>Rekordbox says “You cannot change the assignment for this MIDI code.”</td><td>You have made rows of your own with the same MIDI code (starting with 9C or 9F). Delete them and import again.</td></tr>
+  <tr><td>The track jumps back when you scratch, or the jog wheel does not react without vinyl</td><td>Remove the tick described in <a href="#cuejog">step 6</a>.</td></tr>
+  <tr><td>Scratching feels late</td><td>Set the buffer size to 128 (<a href="#audio">section 2.1</a>).</td></tr>
+  <tr><td>The sound crackles</td><td>Set the buffer size to 256.</td></tr>
+  <tr><td>Too quiet, or the meter is often red</td><td>See <a href="#lautstaerke">section 2.3</a>.</td></tr>
+  <tr><td>“Hercules disconnected”</td><td>Check the USB cable and the power. The bridge connects again by itself after about 4 seconds. Rekordbox can stay open.</td></tr>
+  <tr><td>“Another edition of “Inpulse 500 Bridge Rekordbox” is already open”</td><td>Only one can run. Close the other one. It may be small, as an icon next to the clock.</td></tr>
+  <tr><td>“… is already in use”</td><td>Close Rekordbox and this program, then start again. The bridge first.</td></tr>
+  <tr><td>The window does not open</td><td>Did you extract the whole ZIP file? If a message appears, details are in <code>%LOCALAPPDATA%\RekordJog\window-errors.txt</code>.</td></tr>
+  <tr><td>Windows does not offer “Run anyway”</td><td>Some PCs only allow signed programs, for example with Smart App Control in Windows 11. The program does not run there. Do not switch the protection off just for this.</td></tr>
+  <tr><td>Sampler pads all have the same color</td><td>The file <code>stored-colors\library-key.txt</code> is missing. Everything else works without it.</td></tr>
+</table>
+<h3 id="absturz">After a crash</h3>
+<p>If the bridge ends suddenly, the music keeps playing, but the Hercules does nothing any more. Lights can stay on, and a held pad effect can hang. Do this:</p>
+<ol>
+  <li>If an effect hangs, switch it off with the mouse in Rekordbox.</li>
+  <li>When you can stop the music: close Rekordbox.</li>
+  <li>Press <strong>Start</strong> in this program. If the window is gone, open <strong>Inpulse 500 Bridge Rekordbox.exe</strong> again first. Wait for “Running”.</li>
+  <li>Open Rekordbox again.</li>
+</ol>
+<p>It does not work without restarting Rekordbox: it only finds the connections of the bridge when it starts.</p>
+<h3 id="fehlerbericht">Error report</h3>
+<p>In the tab <strong>Log</strong>, <strong>Create error report</strong> puts a ZIP file on your desktop. <strong>Nothing is sent.</strong> You decide who gets it. It holds the last logs, your settings and the versions. It does not hold your music, your library or account data. Your Windows user name is replaced.</p>
+
+<h2 id="version">8. Rekordbox version</h2>
+<p>The program is optimized for Rekordbox <strong>7.3.0</strong>. With <strong>7.2.14</strong> all extras are on too; if the browser ring or the Beatmatch Guide shows something wrong there, use 7.3.0. You can choose, open and use <strong>any other version</strong> as well. Only a few extras are off then. The program tells you so in the window. You do not have to do anything.</p>
+<p>Why: for these extras the program reads a few values directly from Rekordbox. They lie elsewhere in every version. With another version it reads nothing there. It never writes into Rekordbox.</p>
+<table>
+  <tr><th>With another version</th><th></th></tr>
+  <tr><td>Works</td><td>Jog wheels, scratching, buttons, faders, pads with the colors Rekordbox reports, lights, deck numbers</td></tr>
+  <tr><td>Is off</td><td>Browser ring in time, Beatmatch Guide, blinking at the end of the track, stored hot cue colors</td></tr>
+</table>
+
+<h2 id="entfernen">9. Update and remove</h2>
+<h3>Update</h3>
+<ol>
+  <li>Close Rekordbox and this program.</li>
+  <li>Extract the new ZIP file into a new folder and start Inpulse 500 Bridge Rekordbox.exe there. Your settings and profiles stay.</li>
+  <li>Look at the tab Setup. If Mapping has a red cross, import it again (<a href="#mapping">step 4</a>). If you use “Start with Windows”, switch it on again.</li>
+  <li>Delete the old folder.</li>
+</ol>
+<h3>Remove</h3>
+<ol>
+  <li>In the tab Setup switch off <strong>Start with Windows</strong>. Then close the program.</li>
+  <li>Delete the folder <strong>Inpulse 500 Bridge Rekordbox</strong>.</li>
+  <li>Settings and logs: press <kbd>Windows</kbd>+<kbd>R</kbd>, type <code>%LOCALAPPDATA%</code> and press <kbd>Enter</kbd>. Delete the folder <strong>RekordJog</strong> there (it still has the old name).</li>
+  <li>Uninstall loopMIDI in the Windows settings under <strong>Apps</strong>, if no other program needs it.</li>
+  <li>The mapping can stay in Rekordbox. It does nothing without the program.</li>
+  <li>Maybe also: files named <code>Inpulse-500-Bridge-Rekordbox-error-report-…</code> on the desktop, and folders named <code>Inpulse-500-Bridge-Rekordbox-loopMIDI-…</code> or <code>rekordjog-pad-…</code> in <code>%TEMP%</code>.</li>
+</ol>
+
+<h2 id="herkunft">10. Origin and license</h2>
+<p>Inpulse 500 Bridge Rekordbox builds on the project <strong>RekordJog</strong> by timkondratiev (<a href="https://github.com/timkondratev/RekordJog">github.com/timkondratev/RekordJog</a>, MIT license). The license texts of all parts are in the folder <code>licenses</code>.</p>
+<p>Rekordbox is a trademark of AlphaTheta Corporation. Hercules and DJControl Inpulse are trademarks of Guillemot Corporation.</p>
+
+</main>
+</body>
+</html>

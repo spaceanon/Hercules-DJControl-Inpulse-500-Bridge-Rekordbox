@@ -1,0 +1,136 @@
+@file,1,Hercules Inpulse 500
+#name,function,type,input,deck1,deck2,deck3,deck4,output,deck1,deck2,deck3,deck4,option,comment
+TempoSlider,TempoSlider,KnobSliderHiRes,B000,0,1,,,,,,,,Fast,Hercules: Tempofader
+Vinyl,Vinyl,Button,9017,0,1,,,,,,,,,Hercules: VINYL-Taste
+MasterLevel,,KnobSlider,B608,,,,,,,,,,,Hercules: Master-Lautstaerke
+Quantize,,Button,,900B,910B,,,,900B,910B,,,,Hercules: Quantize-Taste (Taste und Licht)
+LoadedIndicator,LoadedIndicator,Indicator,,,,,,,9B00,9B01,,,RO;Priority=100,Nur Licht: Track geladen (Ladeanzeige)
+OnAirIndicator,OnAirIndicator,Indicator,,,,,,,BB04,BB05,,,RO;Priority=100,Nur Licht: On Air (Decknummer)
+PAD1_HotCue,PAD1.HotCue.Call,DdjSx2Pad,,,,,,,9E24,9E26,,,Fast,Nur Licht: Pad 1 Hot Cue
+PAD1_HotCue+Shift,PAD1.HotCue.Delete,DdjSx2Pad,,,,,,,9D24,9D26,,,Fast,Nur Licht: Pad 1 Hot Cue (SHIFT)
+PAD2_HotCue,PAD2.HotCue.Call,DdjSx2Pad,,,,,,,9E20,9E22,,,Fast,Nur Licht: Pad 2 Hot Cue
+PAD2_HotCue+Shift,PAD2.HotCue.Delete,DdjSx2Pad,,,,,,,9D20,9D22,,,Fast,Nur Licht: Pad 2 Hot Cue (SHIFT)
+PAD3_HotCue,PAD3.HotCue.Call,DdjSx2Pad,,,,,,,9E1C,9E1E,,,Fast,Nur Licht: Pad 3 Hot Cue
+PAD3_HotCue+Shift,PAD3.HotCue.Delete,DdjSx2Pad,,,,,,,9D1C,9D1E,,,Fast,Nur Licht: Pad 3 Hot Cue (SHIFT)
+PAD4_HotCue,PAD4.HotCue.Call,DdjSx2Pad,,,,,,,9E18,9E1A,,,Fast,Nur Licht: Pad 4 Hot Cue
+PAD4_HotCue+Shift,PAD4.HotCue.Delete,DdjSx2Pad,,,,,,,9D18,9D1A,,,Fast,Nur Licht: Pad 4 Hot Cue (SHIFT)
+PAD5_HotCue,PAD5.HotCue.Call,DdjSx2Pad,,,,,,,9E25,9E27,,,Fast,Nur Licht: Pad 5 Hot Cue
+PAD5_HotCue+Shift,PAD5.HotCue.Delete,DdjSx2Pad,,,,,,,9D25,9D27,,,Fast,Nur Licht: Pad 5 Hot Cue (SHIFT)
+PAD6_HotCue,PAD6.HotCue.Call,DdjSx2Pad,,,,,,,9E21,9E23,,,Fast,Nur Licht: Pad 6 Hot Cue
+PAD6_HotCue+Shift,PAD6.HotCue.Delete,DdjSx2Pad,,,,,,,9D21,9D23,,,Fast,Nur Licht: Pad 6 Hot Cue (SHIFT)
+PAD7_HotCue,PAD7.HotCue.Call,DdjSx2Pad,,,,,,,9E1D,9E1F,,,Fast,Nur Licht: Pad 7 Hot Cue
+PAD7_HotCue+Shift,PAD7.HotCue.Delete,DdjSx2Pad,,,,,,,9D1D,9D1F,,,Fast,Nur Licht: Pad 7 Hot Cue (SHIFT)
+PAD8_HotCue,PAD8.HotCue.Call,DdjSx2Pad,,,,,,,9E19,9E1B,,,Fast,Nur Licht: Pad 8 Hot Cue
+PAD8_HotCue+Shift,PAD8.HotCue.Delete,DdjSx2Pad,,,,,,,9D19,9D1B,,,Fast,Nur Licht: Pad 8 Hot Cue (SHIFT)
+PAD1_PadFx1,PAD1.PadFx1,DdjSx2Pad,,,,,,,9710,9810,,,Fast,Nur Licht: Pad 1 Pad FX 1
+PAD2_PadFx1,PAD2.PadFx1,DdjSx2Pad,,,,,,,9711,9811,,,Fast,Nur Licht: Pad 2 Pad FX 1
+PAD3_PadFx1,PAD3.PadFx1,DdjSx2Pad,,,,,,,9712,9812,,,Fast,Nur Licht: Pad 3 Pad FX 1
+PAD4_PadFx1,PAD4.PadFx1,DdjSx2Pad,,,,,,,9713,9813,,,Fast,Nur Licht: Pad 4 Pad FX 1
+PAD5_PadFx1,PAD5.PadFx1,DdjSx2Pad,,,,,,,9714,9814,,,Fast,Nur Licht: Pad 5 Pad FX 1
+PAD6_PadFx1,PAD6.PadFx1,DdjSx2Pad,,,,,,,9715,9815,,,Fast,Nur Licht: Pad 6 Pad FX 1
+PAD7_PadFx1,PAD7.PadFx1,DdjSx2Pad,,,,,,,9716,9816,,,Fast,Nur Licht: Pad 7 Pad FX 1
+PAD8_PadFx1,PAD8.PadFx1,DdjSx2Pad,,,,,,,9717,9817,,,Fast,Nur Licht: Pad 8 Pad FX 1
+PAD1_PadFx1+Shift,,DdjSx2Pad,,,,,,,9718,9818,,,Fast,Nur Licht: Pad 1 Pad FX 1 (SHIFT)
+PAD2_PadFx1+Shift,,DdjSx2Pad,,,,,,,9719,9819,,,Fast,Nur Licht: Pad 2 Pad FX 1 (SHIFT)
+PAD3_PadFx1+Shift,,DdjSx2Pad,,,,,,,971A,981A,,,Fast,Nur Licht: Pad 3 Pad FX 1 (SHIFT)
+PAD4_PadFx1+Shift,,DdjSx2Pad,,,,,,,971B,981B,,,Fast,Nur Licht: Pad 4 Pad FX 1 (SHIFT)
+PAD5_PadFx1+Shift,,DdjSx2Pad,,,,,,,971C,981C,,,Fast,Nur Licht: Pad 5 Pad FX 1 (SHIFT)
+PAD6_PadFx1+Shift,,DdjSx2Pad,,,,,,,971D,981D,,,Fast,Nur Licht: Pad 6 Pad FX 1 (SHIFT)
+PAD7_PadFx1+Shift,,DdjSx2Pad,,,,,,,971E,981E,,,Fast,Nur Licht: Pad 7 Pad FX 1 (SHIFT)
+PAD8_PadFx1+Shift,,DdjSx2Pad,,,,,,,971F,981F,,,Fast,Nur Licht: Pad 8 Pad FX 1 (SHIFT)
+PAD1_Slicer,PAD1.Slicer,DdjSx2Pad,,,,,,,9720,9820,,,Fast,Nur Licht: Pad 1 Slicer
+PAD2_Slicer,PAD2.Slicer,DdjSx2Pad,,,,,,,9721,9821,,,Fast,Nur Licht: Pad 2 Slicer
+PAD3_Slicer,PAD3.Slicer,DdjSx2Pad,,,,,,,9722,9822,,,Fast,Nur Licht: Pad 3 Slicer
+PAD4_Slicer,PAD4.Slicer,DdjSx2Pad,,,,,,,9723,9823,,,Fast,Nur Licht: Pad 4 Slicer
+PAD5_Slicer,PAD5.Slicer,DdjSx2Pad,,,,,,,9724,9824,,,Fast,Nur Licht: Pad 5 Slicer
+PAD6_Slicer,PAD6.Slicer,DdjSx2Pad,,,,,,,9725,9825,,,Fast,Nur Licht: Pad 6 Slicer
+PAD7_Slicer,PAD7.Slicer,DdjSx2Pad,,,,,,,9726,9826,,,Fast,Nur Licht: Pad 7 Slicer
+PAD8_Slicer,PAD8.Slicer,DdjSx2Pad,,,,,,,9727,9827,,,Fast,Nur Licht: Pad 8 Slicer
+PAD1_Slicer+Shift,,DdjSx2Pad,,,,,,,9728,9828,,,Fast,Nur Licht: Pad 1 Slicer (SHIFT)
+PAD2_Slicer+Shift,,DdjSx2Pad,,,,,,,9729,9829,,,Fast,Nur Licht: Pad 2 Slicer (SHIFT)
+PAD3_Slicer+Shift,,DdjSx2Pad,,,,,,,972A,982A,,,Fast,Nur Licht: Pad 3 Slicer (SHIFT)
+PAD4_Slicer+Shift,,DdjSx2Pad,,,,,,,972B,982B,,,Fast,Nur Licht: Pad 4 Slicer (SHIFT)
+PAD5_Slicer+Shift,PAD5.Slicer.ShiftRangeLeft,DdjSx2Pad,,,,,,,972C,982C,,,Fast,Nur Licht: Pad 5 Slicer (SHIFT)
+PAD6_Slicer+Shift,PAD5.Slicer.ShiftRangeRight,DdjSx2Pad,,,,,,,972D,982D,,,Fast,Nur Licht: Pad 6 Slicer (SHIFT)
+PAD7_Slicer+Shift,,DdjSx2Pad,,,,,,,972E,982E,,,Fast,Nur Licht: Pad 7 Slicer (SHIFT)
+PAD8_Slicer+Shift,,DdjSx2Pad,,,,,,,972F,982F,,,Fast,Nur Licht: Pad 8 Slicer (SHIFT)
+PAD1_Sampler,PAD1.Sampler.Start,DdjSx2Pad,,,,,,,9730,9830,,,Fast,Nur Licht: Pad 1 Sampler
+PAD2_Sampler,PAD2.Sampler.Start,DdjSx2Pad,,,,,,,9731,9831,,,Fast,Nur Licht: Pad 2 Sampler
+PAD3_Sampler,PAD3.Sampler.Start,DdjSx2Pad,,,,,,,9732,9832,,,Fast,Nur Licht: Pad 3 Sampler
+PAD4_Sampler,PAD4.Sampler.Start,DdjSx2Pad,,,,,,,9733,9833,,,Fast,Nur Licht: Pad 4 Sampler
+PAD5_Sampler,PAD5.Sampler.Start,DdjSx2Pad,,,,,,,9734,9834,,,Fast,Nur Licht: Pad 5 Sampler
+PAD6_Sampler,PAD6.Sampler.Start,DdjSx2Pad,,,,,,,9735,9835,,,Fast,Nur Licht: Pad 6 Sampler
+PAD7_Sampler,PAD7.Sampler.Start,DdjSx2Pad,,,,,,,9736,9836,,,Fast,Nur Licht: Pad 7 Sampler
+PAD8_Sampler,PAD8.Sampler.Start,DdjSx2Pad,,,,,,,9737,9837,,,Fast,Nur Licht: Pad 8 Sampler
+PAD1_Sampler+Shift,PAD1.Sampler.Stop,DdjSx2Pad,,,,,,,9738,9838,,,Fast,Nur Licht: Pad 1 Sampler (SHIFT)
+PAD2_Sampler+Shift,PAD2.Sampler.Stop,DdjSx2Pad,,,,,,,9739,9839,,,Fast,Nur Licht: Pad 2 Sampler (SHIFT)
+PAD3_Sampler+Shift,PAD3.Sampler.Stop,DdjSx2Pad,,,,,,,973A,983A,,,Fast,Nur Licht: Pad 3 Sampler (SHIFT)
+PAD4_Sampler+Shift,PAD4.Sampler.Stop,DdjSx2Pad,,,,,,,973B,983B,,,Fast,Nur Licht: Pad 4 Sampler (SHIFT)
+PAD5_Sampler+Shift,PAD5.Sampler.Stop,DdjSx2Pad,,,,,,,973C,983C,,,Fast,Nur Licht: Pad 5 Sampler (SHIFT)
+PAD6_Sampler+Shift,PAD6.Sampler.Stop,DdjSx2Pad,,,,,,,973D,983D,,,Fast,Nur Licht: Pad 6 Sampler (SHIFT)
+PAD7_Sampler+Shift,PAD7.Sampler.Stop,DdjSx2Pad,,,,,,,973E,983E,,,Fast,Nur Licht: Pad 7 Sampler (SHIFT)
+PAD8_Sampler+Shift,PAD8.Sampler.Stop,DdjSx2Pad,,,,,,,973F,983F,,,Fast,Nur Licht: Pad 8 Sampler (SHIFT)
+PAD1_SlicerLoop,PAD1.SlicerLoop,DdjSx2Pad,,,,,,,9760,9860,,,Fast,Nur Licht: Pad 1 Slicer Loop
+PAD2_SlicerLoop,PAD2.SlicerLoop,DdjSx2Pad,,,,,,,9761,9861,,,Fast,Nur Licht: Pad 2 Slicer Loop
+PAD3_SlicerLoop,PAD3.SlicerLoop,DdjSx2Pad,,,,,,,9762,9862,,,Fast,Nur Licht: Pad 3 Slicer Loop
+PAD4_SlicerLoop,PAD4.SlicerLoop,DdjSx2Pad,,,,,,,9763,9863,,,Fast,Nur Licht: Pad 4 Slicer Loop
+PAD5_SlicerLoop,PAD5.SlicerLoop,DdjSx2Pad,,,,,,,9764,9864,,,Fast,Nur Licht: Pad 5 Slicer Loop
+PAD6_SlicerLoop,PAD6.SlicerLoop,DdjSx2Pad,,,,,,,9765,9865,,,Fast,Nur Licht: Pad 6 Slicer Loop
+PAD7_SlicerLoop,PAD7.SlicerLoop,DdjSx2Pad,,,,,,,9766,9866,,,Fast,Nur Licht: Pad 7 Slicer Loop
+PAD8_SlicerLoop,PAD8.SlicerLoop,DdjSx2Pad,,,,,,,9767,9867,,,Fast,Nur Licht: Pad 8 Slicer Loop
+PAD1_SlicerLoop+Shift,,DdjSx2Pad,,,,,,,9768,9868,,,Fast,Nur Licht: Pad 1 Slicer Loop (SHIFT)
+PAD2_SlicerLoop+Shift,,DdjSx2Pad,,,,,,,9769,9869,,,Fast,Nur Licht: Pad 2 Slicer Loop (SHIFT)
+PAD3_SlicerLoop+Shift,,DdjSx2Pad,,,,,,,976A,986A,,,Fast,Nur Licht: Pad 3 Slicer Loop (SHIFT)
+PAD4_SlicerLoop+Shift,,DdjSx2Pad,,,,,,,976B,986B,,,Fast,Nur Licht: Pad 4 Slicer Loop (SHIFT)
+PAD5_SlicerLoop+Shift,,DdjSx2Pad,,,,,,,976C,986C,,,Fast,Nur Licht: Pad 5 Slicer Loop (SHIFT)
+PAD6_SlicerLoop+Shift,,DdjSx2Pad,,,,,,,976D,986D,,,Fast,Nur Licht: Pad 6 Slicer Loop (SHIFT)
+PAD7_SlicerLoop+Shift,,DdjSx2Pad,,,,,,,976E,986E,,,Fast,Nur Licht: Pad 7 Slicer Loop (SHIFT)
+PAD8_SlicerLoop+Shift,,DdjSx2Pad,,,,,,,976F,986F,,,Fast,Nur Licht: Pad 8 Slicer Loop (SHIFT)
+PAD1_PadFx2,PAD1.PadFx2,DdjSx2Pad,,,,,,,9750,9850,,,Fast,Nur Licht: Pad 1 Pad FX 2
+PAD2_PadFx2,PAD2.PadFx2,DdjSx2Pad,,,,,,,9751,9851,,,Fast,Nur Licht: Pad 2 Pad FX 2
+PAD3_PadFx2,PAD3.PadFx2,DdjSx2Pad,,,,,,,9752,9852,,,Fast,Nur Licht: Pad 3 Pad FX 2
+PAD4_PadFx2,PAD4.PadFx2,DdjSx2Pad,,,,,,,9753,9853,,,Fast,Nur Licht: Pad 4 Pad FX 2
+PAD5_PadFx2,PAD5.PadFx2,DdjSx2Pad,,,,,,,9754,9854,,,Fast,Nur Licht: Pad 5 Pad FX 2
+PAD6_PadFx2,PAD6.PadFx2,DdjSx2Pad,,,,,,,9755,9855,,,Fast,Nur Licht: Pad 6 Pad FX 2
+PAD7_PadFx2,PAD7.PadFx2,DdjSx2Pad,,,,,,,9756,9856,,,Fast,Nur Licht: Pad 7 Pad FX 2
+PAD8_PadFx2,PAD8.PadFx2,DdjSx2Pad,,,,,,,9757,9857,,,Fast,Nur Licht: Pad 8 Pad FX 2
+PAD1_PadFx2+Shift,,DdjSx2Pad,,,,,,,9758,9858,,,Fast,Nur Licht: Pad 1 Pad FX 2 (SHIFT)
+PAD2_PadFx2+Shift,,DdjSx2Pad,,,,,,,9759,9859,,,Fast,Nur Licht: Pad 2 Pad FX 2 (SHIFT)
+PAD3_PadFx2+Shift,,DdjSx2Pad,,,,,,,975A,985A,,,Fast,Nur Licht: Pad 3 Pad FX 2 (SHIFT)
+PAD4_PadFx2+Shift,,DdjSx2Pad,,,,,,,975B,985B,,,Fast,Nur Licht: Pad 4 Pad FX 2 (SHIFT)
+PAD5_PadFx2+Shift,,DdjSx2Pad,,,,,,,975C,985C,,,Fast,Nur Licht: Pad 5 Pad FX 2 (SHIFT)
+PAD6_PadFx2+Shift,,DdjSx2Pad,,,,,,,975D,985D,,,Fast,Nur Licht: Pad 6 Pad FX 2 (SHIFT)
+PAD7_PadFx2+Shift,,DdjSx2Pad,,,,,,,975E,985E,,,Fast,Nur Licht: Pad 7 Pad FX 2 (SHIFT)
+PAD8_PadFx2+Shift,,DdjSx2Pad,,,,,,,975F,985F,,,Fast,Nur Licht: Pad 8 Pad FX 2 (SHIFT)
+PAD1_VelocitySampler,PAD1.VelocitySampler.Start,DdjSx2Pad,,,,,,,9770,9870,,,Fast,Nur Licht: Pad 1 Velocity Sampler
+PAD2_VelocitySampler,PAD2.VelocitySampler.Start,DdjSx2Pad,,,,,,,9771,9871,,,Fast,Nur Licht: Pad 2 Velocity Sampler
+PAD3_VelocitySampler,PAD3.VelocitySampler.Start,DdjSx2Pad,,,,,,,9772,9872,,,Fast,Nur Licht: Pad 3 Velocity Sampler
+PAD4_VelocitySampler,PAD4.VelocitySampler.Start,DdjSx2Pad,,,,,,,9773,9873,,,Fast,Nur Licht: Pad 4 Velocity Sampler
+PAD5_VelocitySampler,PAD5.VelocitySampler.Start,DdjSx2Pad,,,,,,,9774,9874,,,Fast,Nur Licht: Pad 5 Velocity Sampler
+PAD6_VelocitySampler,PAD6.VelocitySampler.Start,DdjSx2Pad,,,,,,,9775,9875,,,Fast,Nur Licht: Pad 6 Velocity Sampler
+PAD7_VelocitySampler,PAD7.VelocitySampler.Start,DdjSx2Pad,,,,,,,9776,9876,,,Fast,Nur Licht: Pad 7 Velocity Sampler
+PAD8_VelocitySampler,PAD8.VelocitySampler.Start,DdjSx2Pad,,,,,,,9777,9877,,,Fast,Nur Licht: Pad 8 Velocity Sampler
+PAD1_VelocitySampler+Shift,PAD1.VelocitySampler.Stop,DdjSx2Pad,,,,,,,9778,9878,,,Fast,Nur Licht: Pad 1 Velocity Sampler (SHIFT)
+PAD2_VelocitySampler+Shift,PAD2.VelocitySampler.Stop,DdjSx2Pad,,,,,,,9779,9879,,,Fast,Nur Licht: Pad 2 Velocity Sampler (SHIFT)
+PAD3_VelocitySampler+Shift,PAD3.VelocitySampler.Stop,DdjSx2Pad,,,,,,,977A,987A,,,Fast,Nur Licht: Pad 3 Velocity Sampler (SHIFT)
+PAD4_VelocitySampler+Shift,PAD4.VelocitySampler.Stop,DdjSx2Pad,,,,,,,977B,987B,,,Fast,Nur Licht: Pad 4 Velocity Sampler (SHIFT)
+PAD5_VelocitySampler+Shift,PAD5.VelocitySampler.Stop,DdjSx2Pad,,,,,,,977C,987C,,,Fast,Nur Licht: Pad 5 Velocity Sampler (SHIFT)
+PAD6_VelocitySampler+Shift,PAD6.VelocitySampler.Stop,DdjSx2Pad,,,,,,,977D,987D,,,Fast,Nur Licht: Pad 6 Velocity Sampler (SHIFT)
+PAD7_VelocitySampler+Shift,PAD7.VelocitySampler.Stop,DdjSx2Pad,,,,,,,977E,987E,,,Fast,Nur Licht: Pad 7 Velocity Sampler (SHIFT)
+PAD8_VelocitySampler+Shift,PAD8.VelocitySampler.Stop,DdjSx2Pad,,,,,,,977F,987F,,,Fast,Nur Licht: Pad 8 Velocity Sampler (SHIFT)
+PAD1_BeatJump,PAD1.BeatJump,DdjSx2Pad,,,,,,,9740,9840,,,Fast,Nur Licht: Pad 1 Beat Jump
+PAD2_BeatJump,PAD2.BeatJump,DdjSx2Pad,,,,,,,9741,9841,,,Fast,Nur Licht: Pad 2 Beat Jump
+PAD3_BeatJump,PAD3.BeatJump,DdjSx2Pad,,,,,,,9742,9842,,,Fast,Nur Licht: Pad 3 Beat Jump
+PAD4_BeatJump,PAD4.BeatJump,DdjSx2Pad,,,,,,,9743,9843,,,Fast,Nur Licht: Pad 4 Beat Jump
+PAD5_BeatJump,PAD5.BeatJump,DdjSx2Pad,,,,,,,9744,9844,,,Fast,Nur Licht: Pad 5 Beat Jump
+PAD6_BeatJump,PAD6.BeatJump,DdjSx2Pad,,,,,,,9745,9845,,,Fast,Nur Licht: Pad 6 Beat Jump
+PAD7_BeatJump,PAD7.BeatJump,DdjSx2Pad,,,,,,,9746,9846,,,Fast,Nur Licht: Pad 7 Beat Jump
+PAD8_BeatJump,PAD8.BeatJump,DdjSx2Pad,,,,,,,9747,9847,,,Fast,Nur Licht: Pad 8 Beat Jump
+PAD1_BeatJump+Shift,,DdjSx2Pad,,,,,,,9748,9848,,,Fast,Nur Licht: Pad 1 Beat Jump (SHIFT)
+PAD2_BeatJump+Shift,,DdjSx2Pad,,,,,,,9749,9849,,,Fast,Nur Licht: Pad 2 Beat Jump (SHIFT)
+PAD3_BeatJump+Shift,,DdjSx2Pad,,,,,,,974A,984A,,,Fast,Nur Licht: Pad 3 Beat Jump (SHIFT)
+PAD4_BeatJump+Shift,,DdjSx2Pad,,,,,,,974B,984B,,,Fast,Nur Licht: Pad 4 Beat Jump (SHIFT)
+PAD5_BeatJump+Shift,,DdjSx2Pad,,,,,,,974C,984C,,,Fast,Nur Licht: Pad 5 Beat Jump (SHIFT)
+PAD6_BeatJump+Shift,,DdjSx2Pad,,,,,,,974D,984D,,,Fast,Nur Licht: Pad 6 Beat Jump (SHIFT)
+PAD7_BeatJump+Shift,,DdjSx2Pad,,,,,,,974E,984E,,,Fast,Nur Licht: Pad 7 Beat Jump (SHIFT)
+PAD8_BeatJump+Shift,,DdjSx2Pad,,,,,,,974F,984F,,,Fast,Nur Licht: Pad 8 Beat Jump (SHIFT)

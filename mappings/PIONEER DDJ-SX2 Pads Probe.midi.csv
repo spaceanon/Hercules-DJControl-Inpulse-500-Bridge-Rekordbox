@@ -1,0 +1,130 @@
+@file,1,PIONEER DDJ-SX2
+LoadedIndicator,LoadedIndicator,Indicator,,,,,,,9B00,9B01,,,RO;Priority=100,Loaded
+PAD1_HotCue,PAD1.HotCue.Call,DdjSx2Pad,,,,,,,9E24,9E26,,,Fast,HOT CUE1
+PAD1_HotCue+Shift,PAD1.HotCue.Delete,DdjSx2Pad,,,,,,,9D24,9D26,,,Fast,Delete HOT CUE1
+PAD2_HotCue,PAD2.HotCue.Call,DdjSx2Pad,,,,,,,9E20,9E22,,,Fast,HOT CUE2
+PAD2_HotCue+Shift,PAD2.HotCue.Delete,DdjSx2Pad,,,,,,,9D20,9D22,,,Fast,Delete HOT CUE2
+PAD3_HotCue,PAD3.HotCue.Call,DdjSx2Pad,,,,,,,9E1C,9E1E,,,Fast,HOT CUE3
+PAD3_HotCue+Shift,PAD3.HotCue.Delete,DdjSx2Pad,,,,,,,9D1C,9D1E,,,Fast,Delete HOT CUE3
+PAD4_HotCue,PAD4.HotCue.Call,DdjSx2Pad,,,,,,,9E18,9E1A,,,Fast,HOT CUE 4
+PAD4_HotCue+Shift,PAD4.HotCue.Delete,DdjSx2Pad,,,,,,,9D18,9D1A,,,Fast,Delete HOT CUE 4
+PAD5_HotCue,PAD5.HotCue.Call,DdjSx2Pad,,,,,,,9E25,9E27,,,Fast,HOT CUE 5
+PAD5_HotCue+Shift,PAD5.HotCue.Delete,DdjSx2Pad,,,,,,,9D25,9D27,,,Fast,Delete HOT CUE 5
+PAD6_HotCue,PAD6.HotCue.Call,DdjSx2Pad,,,,,,,9E21,9E23,,,Fast,HOT CUE 6
+PAD6_HotCue+Shift,PAD6.HotCue.Delete,DdjSx2Pad,,,,,,,9D21,9D23,,,Fast,Delete HOT CUE 6
+PAD7_HotCue,PAD7.HotCue.Call,DdjSx2Pad,,,,,,,9E1D,9E1F,,,Fast,HOT CUE 7
+PAD7_HotCue+Shift,PAD7.HotCue.Delete,DdjSx2Pad,,,,,,,9D1D,9D1F,,,Fast,Delete HOT CUE 7
+PAD8_HotCue,PAD8.HotCue.Call,DdjSx2Pad,,,,,,,9E19,9E1B,,,Fast,HOT CUE 8
+PAD8_HotCue+Shift,PAD8.HotCue.Delete,DdjSx2Pad,,,,,,,9D19,9D1B,,,Fast,Delete HOT CUE 8
+PAD1_PadFx1,PAD1.PadFx1,DdjSx2Pad,,,,,,,9710,9810,,,Fast,PAD FX1 Slot1 (momentary)
+PAD2_PadFx1,PAD2.PadFx1,DdjSx2Pad,,,,,,,9711,9811,,,Fast,PAD FX1 Slot2 (momentary)
+PAD3_PadFx1,PAD3.PadFx1,DdjSx2Pad,,,,,,,9712,9812,,,Fast,PAD FX1 Slot3 (momentary)
+PAD4_PadFx1,PAD4.PadFx1,DdjSx2Pad,,,,,,,9713,9813,,,Fast,PAD FX1 Slot4 (momentary)
+PAD5_PadFx1,PAD5.PadFx1,DdjSx2Pad,,,,,,,9714,9814,,,Fast,PAD FX1 Slot5 (momentary)
+PAD6_PadFx1,PAD6.PadFx1,DdjSx2Pad,,,,,,,9715,9815,,,Fast,PAD FX1 Slot6 (momentary)
+PAD7_PadFx1,PAD7.PadFx1,DdjSx2Pad,,,,,,,9716,9816,,,Fast,PAD FX1 Slot7 (momentary)
+PAD8_PadFx1,PAD8.PadFx1,DdjSx2Pad,,,,,,,9717,9817,,,Fast,PAD FX1 Slot8 (momentary)
+PAD1_PadFx1+Shift,,DdjSx2Pad,,,,,,,9718,9818,,,Fast,PAD FX1 Slot1 (momentary)
+PAD2_PadFx1+Shift,,DdjSx2Pad,,,,,,,9719,9819,,,Fast,PAD FX1 Slot2 (momentary)
+PAD3_PadFx1+Shift,,DdjSx2Pad,,,,,,,971A,981A,,,Fast,PAD FX1 Slot3 (momentary)
+PAD4_PadFx1+Shift,,DdjSx2Pad,,,,,,,971B,981B,,,Fast,PAD FX1 Slot4 (momentary)
+PAD5_PadFx1+Shift,,DdjSx2Pad,,,,,,,971C,981C,,,Fast,PAD FX1 Slot5 (momentary)
+PAD6_PadFx1+Shift,,DdjSx2Pad,,,,,,,971D,981D,,,Fast,PAD FX1 Slot6 (momentary)
+PAD7_PadFx1+Shift,,DdjSx2Pad,,,,,,,971E,981E,,,Fast,PAD FX1 Slot7 (momentary)
+PAD8_PadFx1+Shift,,DdjSx2Pad,,,,,,,971F,981F,,,Fast,PAD FX1 Slot8 (momentary)
+PAD1_Slicer,PAD1.Slicer,DdjSx2Pad,,,,,,,9720,9820,,,Fast,SLICER 1 Play
+PAD2_Slicer,PAD2.Slicer,DdjSx2Pad,,,,,,,9721,9821,,,Fast,SLICER 2 Play
+PAD3_Slicer,PAD3.Slicer,DdjSx2Pad,,,,,,,9722,9822,,,Fast,SLICER 3 Play
+PAD4_Slicer,PAD4.Slicer,DdjSx2Pad,,,,,,,9723,9823,,,Fast,SLICER 4 Play
+PAD5_Slicer,PAD5.Slicer,DdjSx2Pad,,,,,,,9724,9824,,,Fast,SLICER 5 Play
+PAD6_Slicer,PAD6.Slicer,DdjSx2Pad,,,,,,,9725,9825,,,Fast,SLICER 6 Play
+PAD7_Slicer,PAD7.Slicer,DdjSx2Pad,,,,,,,9726,9826,,,Fast,SLICER 7 Play
+PAD8_Slicer,PAD8.Slicer,DdjSx2Pad,,,,,,,9727,9827,,,Fast,SLICER 8 Play
+PAD1_Slicer+Shift,,DdjSx2Pad,,,,,,,9728,9828,,,Fast,No function assigned here
+PAD2_Slicer+Shift,,DdjSx2Pad,,,,,,,9729,9829,,,Fast,No function assigned here
+PAD3_Slicer+Shift,,DdjSx2Pad,,,,,,,972A,982A,,,Fast,No function assigned here
+PAD4_Slicer+Shift,,DdjSx2Pad,,,,,,,972B,982B,,,Fast,No function assigned here
+PAD5_Slicer+Shift,PAD5.Slicer.ShiftRangeLeft,DdjSx2Pad,,,,,,,972C,982C,,,Fast,DOMAIN MOVE (Left)
+PAD6_Slicer+Shift,PAD5.Slicer.ShiftRangeRight,DdjSx2Pad,,,,,,,972D,982D,,,Fast,DOMAIN MOVE (Right)
+PAD7_Slicer+Shift,,DdjSx2Pad,,,,,,,972E,982E,,,Fast,No function assigned here
+PAD8_Slicer+Shift,,DdjSx2Pad,,,,,,,972F,982F,,,Fast,No function assigned here
+PAD1_Sampler,PAD1.Sampler.Start,DdjSx2Pad,,,,,,,9730,9830,,,Fast,Sample Slot 1 play
+PAD2_Sampler,PAD2.Sampler.Start,DdjSx2Pad,,,,,,,9731,9831,,,Fast,Sample Slot2 play
+PAD3_Sampler,PAD3.Sampler.Start,DdjSx2Pad,,,,,,,9732,9832,,,Fast,Sample Slot 3 play
+PAD4_Sampler,PAD4.Sampler.Start,DdjSx2Pad,,,,,,,9733,9833,,,Fast,Sample Slot 4 play
+PAD5_Sampler,PAD5.Sampler.Start,DdjSx2Pad,,,,,,,9734,9834,,,Fast,Sample Slot 5 play
+PAD6_Sampler,PAD6.Sampler.Start,DdjSx2Pad,,,,,,,9735,9835,,,Fast,Sample Slot 6 play
+PAD7_Sampler,PAD7.Sampler.Start,DdjSx2Pad,,,,,,,9736,9836,,,Fast,Sample Slot 7 play
+PAD8_Sampler,PAD8.Sampler.Start,DdjSx2Pad,,,,,,,9737,9837,,,Fast,Sample Slot 8 play
+PAD1_Sampler+Shift,PAD1.Sampler.Stop,DdjSx2Pad,,,,,,,9738,9838,,,Fast,Sample Slot 1 stop
+PAD2_Sampler+Shift,PAD2.Sampler.Stop,DdjSx2Pad,,,,,,,9739,9839,,,Fast,Sample Slot2 stop
+PAD3_Sampler+Shift,PAD3.Sampler.Stop,DdjSx2Pad,,,,,,,973A,983A,,,Fast,Sample Slot 3 stop
+PAD4_Sampler+Shift,PAD4.Sampler.Stop,DdjSx2Pad,,,,,,,973B,983B,,,Fast,Sample Slot 4 stop
+PAD5_Sampler+Shift,PAD5.Sampler.Stop,DdjSx2Pad,,,,,,,973C,983C,,,Fast,Sample Slot 5 stop
+PAD6_Sampler+Shift,PAD6.Sampler.Stop,DdjSx2Pad,,,,,,,973D,983D,,,Fast,Sample Slot 6 stop
+PAD7_Sampler+Shift,PAD7.Sampler.Stop,DdjSx2Pad,,,,,,,973E,983E,,,Fast,Sample Slot 7 stop
+PAD8_Sampler+Shift,PAD8.Sampler.Stop,DdjSx2Pad,,,,,,,973F,983F,,,Fast,Sample Slot 8 stop
+PAD1_SlicerLoop,PAD1.SlicerLoop,DdjSx2Pad,,,,,,,9760,9860,,,Fast,SLICER LOOP
+PAD2_SlicerLoop,PAD2.SlicerLoop,DdjSx2Pad,,,,,,,9761,9861,,,Fast,SLICER LOOP
+PAD3_SlicerLoop,PAD3.SlicerLoop,DdjSx2Pad,,,,,,,9762,9862,,,Fast,SLICER LOOP
+PAD4_SlicerLoop,PAD4.SlicerLoop,DdjSx2Pad,,,,,,,9763,9863,,,Fast,SLICER LOOP
+PAD5_SlicerLoop,PAD5.SlicerLoop,DdjSx2Pad,,,,,,,9764,9864,,,Fast,SLICER LOOP
+PAD6_SlicerLoop,PAD6.SlicerLoop,DdjSx2Pad,,,,,,,9765,9865,,,Fast,SLICER LOOP
+PAD7_SlicerLoop,PAD7.SlicerLoop,DdjSx2Pad,,,,,,,9766,9866,,,Fast,SLICER LOOP
+PAD8_SlicerLoop,PAD8.SlicerLoop,DdjSx2Pad,,,,,,,9767,9867,,,Fast,SLICER LOOP
+PAD1_SlicerLoop+Shift,,DdjSx2Pad,,,,,,,9768,9868,,,Fast,No function assigned here
+PAD2_SlicerLoop+Shift,,DdjSx2Pad,,,,,,,9769,9869,,,Fast,No function assigned here
+PAD3_SlicerLoop+Shift,,DdjSx2Pad,,,,,,,976A,986A,,,Fast,No function assigned here
+PAD4_SlicerLoop+Shift,,DdjSx2Pad,,,,,,,976B,986B,,,Fast,No function assigned here
+PAD5_SlicerLoop+Shift,,DdjSx2Pad,,,,,,,976C,986C,,,Fast,No function assigned here
+PAD6_SlicerLoop+Shift,,DdjSx2Pad,,,,,,,976D,986D,,,Fast,No function assigned here
+PAD7_SlicerLoop+Shift,,DdjSx2Pad,,,,,,,976E,986E,,,Fast,No function assigned here
+PAD8_SlicerLoop+Shift,,DdjSx2Pad,,,,,,,976F,986F,,,Fast,No function assigned here
+PAD1_PadFx2,PAD1.PadFx2,DdjSx2Pad,,,,,,,9750,9850,,,Fast,PAD FX2 Slot1 (momentary)
+PAD2_PadFx2,PAD2.PadFx2,DdjSx2Pad,,,,,,,9751,9851,,,Fast,PAD FX2 Slot2 (momentary)
+PAD3_PadFx2,PAD3.PadFx2,DdjSx2Pad,,,,,,,9752,9852,,,Fast,PAD FX2 Slot3 (momentary)
+PAD4_PadFx2,PAD4.PadFx2,DdjSx2Pad,,,,,,,9753,9853,,,Fast,PAD FX2 Slot4 (momentary)
+PAD5_PadFx2,PAD5.PadFx2,DdjSx2Pad,,,,,,,9754,9854,,,Fast,PAD FX2 Slot5 (momentary)
+PAD6_PadFx2,PAD6.PadFx2,DdjSx2Pad,,,,,,,9755,9855,,,Fast,PAD FX2 Slot6 (momentary)
+PAD7_PadFx2,PAD7.PadFx2,DdjSx2Pad,,,,,,,9756,9856,,,Fast,PAD FX2 Slot7 (momentary)
+PAD8_PadFx2,PAD8.PadFx2,DdjSx2Pad,,,,,,,9757,9857,,,Fast,PAD FX2 Slot8 (momentary)
+PAD1_PadFx2+Shift,,DdjSx2Pad,,,,,,,9758,9858,,,Fast,PAD FX2 Slot1 (momentary)
+PAD2_PadFx2+Shift,,DdjSx2Pad,,,,,,,9759,9859,,,Fast,PAD FX2 Slot2 (momentary)
+PAD3_PadFx2+Shift,,DdjSx2Pad,,,,,,,975A,985A,,,Fast,PAD FX2 Slot3 (momentary)
+PAD4_PadFx2+Shift,,DdjSx2Pad,,,,,,,975B,985B,,,Fast,PAD FX2 Slot4 (momentary)
+PAD5_PadFx2+Shift,,DdjSx2Pad,,,,,,,975C,985C,,,Fast,PAD FX2 Slot5 (momentary)
+PAD6_PadFx2+Shift,,DdjSx2Pad,,,,,,,975D,985D,,,Fast,PAD FX2 Slot6 (momentary)
+PAD7_PadFx2+Shift,,DdjSx2Pad,,,,,,,975E,985E,,,Fast,PAD FX2 Slot7 (momentary)
+PAD8_PadFx2+Shift,,DdjSx2Pad,,,,,,,975F,985F,,,Fast,PAD FX2 Slot8 (momentary)
+PAD1_VelocitySampler,PAD1.VelocitySampler.Start,DdjSx2Pad,,,,,,,9770,9870,,,Fast,Sample Slot1 Play
+PAD2_VelocitySampler,PAD2.VelocitySampler.Start,DdjSx2Pad,,,,,,,9771,9871,,,Fast,Sample Slot2 Play
+PAD3_VelocitySampler,PAD3.VelocitySampler.Start,DdjSx2Pad,,,,,,,9772,9872,,,Fast,Sample Slot3 Play
+PAD4_VelocitySampler,PAD4.VelocitySampler.Start,DdjSx2Pad,,,,,,,9773,9873,,,Fast,Sample Slot4 Play
+PAD5_VelocitySampler,PAD5.VelocitySampler.Start,DdjSx2Pad,,,,,,,9774,9874,,,Fast,Sample Slot5 Play
+PAD6_VelocitySampler,PAD6.VelocitySampler.Start,DdjSx2Pad,,,,,,,9775,9875,,,Fast,Sample Slot6 Play
+PAD7_VelocitySampler,PAD7.VelocitySampler.Start,DdjSx2Pad,,,,,,,9776,9876,,,Fast,Sample Slot7 Play
+PAD8_VelocitySampler,PAD8.VelocitySampler.Start,DdjSx2Pad,,,,,,,9777,9877,,,Fast,Sample Slot8 Play
+PAD1_VelocitySampler+Shift,PAD1.VelocitySampler.Stop,DdjSx2Pad,,,,,,,9778,9878,,,Fast,Sample Slot 1 stop
+PAD2_VelocitySampler+Shift,PAD2.VelocitySampler.Stop,DdjSx2Pad,,,,,,,9779,9879,,,Fast,Sample Slot 2 stop
+PAD3_VelocitySampler+Shift,PAD3.VelocitySampler.Stop,DdjSx2Pad,,,,,,,977A,987A,,,Fast,Sample Slot 3 stop
+PAD4_VelocitySampler+Shift,PAD4.VelocitySampler.Stop,DdjSx2Pad,,,,,,,977B,987B,,,Fast,Sample Slot 4 stop
+PAD5_VelocitySampler+Shift,PAD5.VelocitySampler.Stop,DdjSx2Pad,,,,,,,977C,987C,,,Fast,Sample Slot 5 stop
+PAD6_VelocitySampler+Shift,PAD6.VelocitySampler.Stop,DdjSx2Pad,,,,,,,977D,987D,,,Fast,Sample Slot 6 stop
+PAD7_VelocitySampler+Shift,PAD7.VelocitySampler.Stop,DdjSx2Pad,,,,,,,977E,987E,,,Fast,Sample Slot 7 stop
+PAD8_VelocitySampler+Shift,PAD8.VelocitySampler.Stop,DdjSx2Pad,,,,,,,977F,987F,,,Fast,Sample Slot 8 stop
+PAD1_BeatJump,PAD1.BeatJump,DdjSx2Pad,,,,,,,9740,9840,,,Fast,BEAT JUMP (REV1)
+PAD2_BeatJump,PAD2.BeatJump,DdjSx2Pad,,,,,,,9741,9841,,,Fast,BEAT JUMP (FWD1)
+PAD3_BeatJump,PAD3.BeatJump,DdjSx2Pad,,,,,,,9742,9842,,,Fast,BEAT JUMP (REV2)
+PAD4_BeatJump,PAD4.BeatJump,DdjSx2Pad,,,,,,,9743,9843,,,Fast,BEAT JUMP (FWD2)
+PAD5_BeatJump,PAD5.BeatJump,DdjSx2Pad,,,,,,,9744,9844,,,Fast,BEAT JUMP (REV3)
+PAD6_BeatJump,PAD6.BeatJump,DdjSx2Pad,,,,,,,9745,9845,,,Fast,BEAT JUMP (FWD3)
+PAD7_BeatJump,PAD7.BeatJump,DdjSx2Pad,,,,,,,9746,9846,,,Fast,BEAT JUMP (REV4)
+PAD8_BeatJump,PAD8.BeatJump,DdjSx2Pad,,,,,,,9747,9847,,,Fast,BEAT JUMP (FWD4)
+PAD1_BeatJump+Shift,,DdjSx2Pad,,,,,,,9748,9848,,,Fast,BEAT JUMP (REV1)
+PAD2_BeatJump+Shift,,DdjSx2Pad,,,,,,,9749,9849,,,Fast,BEAT JUMP (FWD1)
+PAD3_BeatJump+Shift,,DdjSx2Pad,,,,,,,974A,984A,,,Fast,BEAT JUMP (REV2)
+PAD4_BeatJump+Shift,,DdjSx2Pad,,,,,,,974B,984B,,,Fast,BEAT JUMP (FWD2)
+PAD5_BeatJump+Shift,,DdjSx2Pad,,,,,,,974C,984C,,,Fast,BEAT JUMP (REV3)
+PAD6_BeatJump+Shift,,DdjSx2Pad,,,,,,,974D,984D,,,Fast,BEAT JUMP (FWD3)
+PAD7_BeatJump+Shift,,DdjSx2Pad,,,,,,,974E,984E,,,Fast,BEAT JUMP (REV4)
+PAD8_BeatJump+Shift,,DdjSx2Pad,,,,,,,974F,984F,,,Fast,BEAT JUMP (FWD4)

@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inpulse 500 Bridge Rekordbox – Anleitung</title>
+<style>
+  :root { color-scheme: light dark; --bg:#fff; --fg:#1d2330; --muted:#566074; --line:#d5dae3; --card:#f4f6fa; --accent:#0b57d0; --warn:#fff3cd; --warnfg:#5c4400; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14171d; --fg:#e6e9ef; --muted:#a3adbf; --line:#363c49; --card:#1d222b; --accent:#8ab4ff; --warn:#3b3112; --warnfg:#f3deaa; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 52rem; margin: 0 auto; padding: 1.5rem 1.2rem 4rem; }
+  h1 { font-size: 2rem; margin: .2rem 0 .3rem; }
+  h2 { font-size: 1.5rem; margin: 2.6rem 0 .6rem; padding-top: .6rem; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.15rem; margin: 1.6rem 0 .4rem; }
+  a { color: var(--accent); }
+  nav { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: .8rem 1.2rem; margin: 1.2rem 0; }
+  nav ol { margin: .3rem 0; padding-left: 1.4rem; columns: 2; column-gap: 2rem; }
+  @media (max-width: 600px) { nav ol { columns: 1; } }
+  table { border-collapse: collapse; width: 100%; margin: .8rem 0 1.2rem; font-size: .95rem; }
+  th, td { border: 1px solid var(--line); padding: .45rem .6rem; text-align: left; vertical-align: top; }
+  th { background: var(--card); }
+  code, kbd { background: var(--card); border: 1px solid var(--line); border-radius: 5px; padding: .05rem .35rem; font-family: Consolas, monospace; font-size: .92em; }
+  .hinweis { background: var(--warn); color: var(--warnfg); border-radius: 8px; padding: .7rem 1rem; margin: 1rem 0; }
+  figure { margin: 1.1rem 0 1.4rem; }
+  figure svg, figure img { display: block; width: 100%; height: auto; border-radius: 12px; }
+  figure img { border: 1px solid var(--line); }
+  figure img.schmal { width: auto; max-width: 100%; margin: 0 auto; }
+  figure svg text { font-family: "Segoe UI", system-ui, sans-serif; }
+  figcaption { color: var(--muted); font-size: .92rem; margin-top: .45rem; text-align: center; }
+  .karten { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .8rem; padding: 0; list-style: none; }
+  .karten li { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: .8rem 1rem; margin: 0; }
+  .karten strong { display: block; margin-bottom: .2rem; }
+  @media print { figure, .karten li { break-inside: avoid; } }
+  .klein { color: var(--muted); font-size: .92rem; }
+  li { margin: .25rem 0; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Inpulse 500 Bridge Rekordbox – Anleitung</h1>
+<p><em>Inoffizielles Projekt, nicht von Hercules oder AlphaTheta/Pioneer DJ und nicht mit ihnen verbunden.</em><br>
+<em lang="en">Unofficial project, not made by or connected to Hercules or AlphaTheta/Pioneer DJ.</em></p>
+<p class="klein">Für den Hercules DJControl Inpulse 500 mit Rekordbox 7.3.0 unter Windows 10 und 11. Diese Datei braucht kein Internet. · <a href="GUIDE.html" lang="en">English version: GUIDE.html</a></p>
+
+<h2 id="kurz">Kurzanleitung</h2>
+<p>Inpulse 500 Bridge Rekordbox verbindet den Hercules DJControl Inpulse 500 mit Rekordbox. Die Schritte 1 bis 6 machst du nur einmal. Das dauert etwa 15 Minuten.</p>
+
+<h3>1. Herunterladen und entpacken</h3>
+<ol>
+  <li>Lade die Datei <code>Inpulse-500-Bridge-Rekordbox-….zip</code> von der Release-Seite des Projekts herunter.</li>
+  <li>Klicke mit der rechten Maustaste auf die Datei und wähle <strong>Alle extrahieren…</strong></li>
+  <li>Lege den Ordner <strong>Inpulse 500 Bridge Rekordbox</strong> dorthin, wo er bleiben kann, zum Beispiel in Dokumente.</li>
+</ol>
+<div class="hinweis">Starte das Programm nicht in der ZIP-Datei. Es braucht alle Dateien aus dem Ordner.</div>
+<figure id="bild1">
+<svg viewBox="0 0 800 384" role="img" aria-label="Ordner mit der exe-Datei"><rect x="0" y="0" width="800" height="384" rx="12" fill="#17171a"/><text x="30" y="40" font-size="18" fill="#f5f5f6" text-anchor="start" font-weight="700">Inpulse 500 Bridge Rekordbox</text><rect x="34" y="68" width="22" height="16" rx="3" fill="#ffd277"/><text x="72" y="82" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">_internal</text><rect x="34" y="102" width="22" height="16" rx="3" fill="#ffd277"/><text x="72" y="116" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">docs</text><rect x="34" y="136" width="22" height="16" rx="3" fill="#ffd277"/><text x="72" y="150" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">licenses</text><rect x="34" y="170" width="22" height="16" rx="3" fill="#ffd277"/><text x="72" y="184" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">mappings</text><rect x="34" y="204" width="22" height="16" rx="3" fill="#ffd277"/><text x="72" y="218" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">stored-colors</text><rect x="37" y="236" width="16" height="20" rx="2" fill="#cfd3dc"/><text x="72" y="252" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">ANLEITUNG.html</text><rect x="37" y="270" width="16" height="20" rx="2" fill="#cfd3dc"/><text x="72" y="286" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">GUIDE.html</text><rect x="20" y="298" width="760" height="32" rx="6" fill="#3a3020" stroke="#ffb454" stroke-width="2"/><circle cx="45" cy="314" r="9" fill="#17171a" stroke="#ffb454" stroke-width="4"/><text x="72" y="320" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="700">Inpulse 500 Bridge Rekordbox.exe</text><text x="760" y="320" font-size="16" fill="#ffb454" text-anchor="end" font-weight="700">Hier doppelt klicken</text><rect x="37" y="338" width="16" height="20" rx="2" fill="#cfd3dc"/><text x="72" y="354" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">README.txt</text></svg>
+<figcaption>Der entpackte Ordner</figcaption></figure>
+
+<h3>2. Das Programm starten</h3>
+<ol>
+  <li>Öffne den Ordner und klicke doppelt auf <strong>Inpulse 500 Bridge Rekordbox.exe</strong>.</li>
+  <li>Beim ersten Start sagt Windows vielleicht „Der Computer wurde durch Windows geschützt“ und „Unbekannter Herausgeber“. Klicke auf <strong>Weitere Informationen</strong>, dann auf <strong>Trotzdem ausführen</strong>.</li>
+</ol>
+<p>Das zeigt Windows bei jedem Programm ohne bezahlte Signatur. Klicke nur dann weiter, wenn du das Programm von der Seite des Projekts geladen hast.</p>
+<figure id="bild2">
+<svg viewBox="0 0 800 170" role="img" aria-label="Zwei Klicks bei der Windows-Warnung"><rect x="0" y="0" width="800" height="170" rx="12" fill="#17171a"/><rect x="20" y="20" width="365" height="130" rx="10" fill="#1f4f8f"/><circle cx="56" cy="58" r="18" fill="#ffb454"/><text x="56" y="64" font-size="18" fill="#111" text-anchor="middle" font-weight="700">1</text><rect x="90" y="36" width="270" height="46" rx="4" fill="none"/><text x="225" y="65" font-size="19" fill="#f5f5f6" text-anchor="middle" font-weight="700">Weitere Informationen</text><path d="M125 72H325" stroke="#f5f5f6" stroke-width="1.5"/><text x="202" y="125" font-size="16" fill="#dbe7fb" text-anchor="middle" font-weight="400">Text im Fenster anklicken</text><rect x="415" y="20" width="365" height="130" rx="10" fill="#1f4f8f"/><circle cx="451" cy="58" r="18" fill="#ffb454"/><text x="451" y="64" font-size="18" fill="#111" text-anchor="middle" font-weight="700">2</text><rect x="485" y="36" width="270" height="46" rx="4" fill="#e8eefc"/><text x="620" y="65" font-size="19" fill="#123" text-anchor="middle" font-weight="700">Trotzdem ausführen</text><text x="597" y="125" font-size="16" fill="#dbe7fb" text-anchor="middle" font-weight="400">Knopf unten drücken</text></svg>
+<figcaption>Zeichnung: die zwei Klicks bei der Warnung von Windows</figcaption></figure>
+<p>Das Fenster heißt „Inpulse 500 Bridge Rekordbox“. Es öffnet sich auf Englisch. Auf Deutsch stellst du es im Reiter <strong>Setup</strong> unter <strong>Language</strong>. Danach heißt der Reiter <strong>Einrichtung</strong>.</p>
+
+<h3>3. Treiber und Controller</h3>
+<p>Im Reiter <strong>Einrichtung</strong> steht eine Liste. Ein grünes Häkchen heißt: erledigt. Neben einem roten Kreuz steht der Knopf, der hilft.</p>
+<ol>
+  <li><strong>Hercules-Treiber:</strong> Drücke <strong>Hercules-Treiber herunterladen</strong>. Die Seite von Hercules öffnet sich. Installiere den Treiber von dort.</li>
+  <li><strong>loopMIDI:</strong> Drücke <strong>loopMIDI installieren</strong> und klicke dich durch die Installation. loopMIDI ist kostenlos und kommt von Tobias Erichsen. Du musst darin nichts einstellen, und es muss nicht laufen.</li>
+  <li><strong>Controller:</strong> Stecke den Hercules an (USB und Strom).</li>
+  <li><strong>Rekordbox:</strong> Dort sollte „7.3.0 gefunden, wird unterstützt“ oder „7.2.14 gefunden, alle Extras sind an“ stehen. Eine andere Version geht auch, nur ein paar Extras sind dann aus (<a href="#version">Abschnitt 8</a>).</li>
+</ol>
+<figure id="bild3"><img src="docs/bilder/setup-de.png" width="956" height="820" alt="Der Reiter Einrichtung: Alles ist grün">
+<figcaption>Der Reiter Einrichtung: Alles ist grün</figcaption></figure>
+
+<h3 id="mapping">4. Mapping importieren</h3>
+<p>Das Mapping sagt Rekordbox, welche Taste was macht. Drücke in der Zeile <strong>Mapping</strong> auf <strong>So geht’s</strong>. Das Fenster zeigt dann diese Schritte mit Knöpfen:</p>
+<ol>
+  <li>Schließe Rekordbox. Drücke <strong>Brücke starten</strong> und warte auf „Brücke läuft“.</li>
+  <li>Drücke <strong>Rekordbox öffnen</strong>. Rekordbox fragt nach einem Audiotreiber für den DDJ-SX: Klicke auf <strong>Überspringen</strong>, dann auf <strong>OK</strong>. Installiere nichts.</li>
+  <li>Rekordbox muss im Modus <strong>PERFORMANCE</strong> sein (oben links). Klicke oben rechts auf <strong>MIDI</strong>. Wähle das Gerät <strong>Inpulse 500 Bridge Rekordbox</strong>. Nimm nicht „DJControl Inpulse 500“. Klicke auf <strong>Import</strong> (oder „Importieren“).</li>
+  <li>Drücke in diesem Programm auf <strong>Dateipfad kopieren</strong>. Klicke im Import-Fenster von Rekordbox in das Feld für den Dateinamen, drücke <kbd>Strg</kbd>+<kbd>V</kbd> und dann <strong>Öffnen</strong>.</li>
+  <li>Speichere. Schließe Rekordbox und drücke dann in diesem Programm auf <strong>Stopp</strong>.</li>
+</ol>
+<p>Die Zeile Mapping hat jetzt ein grünes Häkchen, und oben steht „Fertig, du kannst starten“.</p>
+<figure id="bild4"><img src="docs/bilder/mapping-de.png" width="890" height="363" alt="Die fünf Schritte im Fenster, mit Knöpfen">
+<figcaption>Die fünf Schritte im Fenster, mit Knöpfen</figcaption></figure>
+<figure id="bild5"><img src="docs/bilder/driver-de.png" width="438" height="365" alt="Daran erinnert dich das Programm vor dem Öffnen von Rekordbox" class="schmal">
+<figcaption>Daran erinnert dich das Programm vor dem Öffnen von Rekordbox</figcaption></figure>
+
+<h3 id="start">5. In der richtigen Reihenfolge starten</h3>
+<p>Das ist jedes Mal gleich:</p>
+<ol>
+  <li>Rekordbox ist geschlossen.</li>
+  <li>Öffne Inpulse 500 Bridge Rekordbox, drücke <strong>Start</strong> und warte, bis in der Kachel Brücke „Läuft“ steht.</li>
+  <li>Öffne Rekordbox. Bei der Frage nach dem DDJ-SX-Treiber klickst du wieder auf <strong>Überspringen</strong> und <strong>OK</strong>.</li>
+</ol>
+
+<figure id="reihenfolge">
+<svg viewBox="0 0 800 130" role="img" aria-label="Erst dieses Programm, dann Rekordbox"><rect x="0" y="0" width="800" height="130" rx="12" fill="#17171a"/><rect x="20" y="20" width="236" height="90" rx="12" fill="#26262b" stroke="#ffb454" stroke-width="2"/><text x="138" y="58" font-size="19" fill="#f5f5f6" text-anchor="middle" font-weight="700">1. Dieses Programm</text><text x="138" y="88" font-size="17" fill="#a9a9b3" text-anchor="middle" font-weight="400">Start drücken</text><path d="M258 65L270.0 65.0" stroke="#f5f5f6" stroke-width="4" fill="none"/><polygon points="280,65 267.4,58.9 267.4,71.1" fill="#f5f5f6"/><rect x="282" y="20" width="236" height="90" rx="12" fill="#26262b" stroke="#3ddc84" stroke-width="2"/><text x="400" y="58" font-size="19" fill="#f5f5f6" text-anchor="middle" font-weight="700">2. Warten</text><text x="400" y="88" font-size="17" fill="#a9a9b3" text-anchor="middle" font-weight="400">Brücke: „Läuft“</text><path d="M520 65L532.0 65.0" stroke="#f5f5f6" stroke-width="4" fill="none"/><polygon points="542,65 529.4,58.9 529.4,71.1" fill="#f5f5f6"/><rect x="544" y="20" width="236" height="90" rx="12" fill="#26262b" stroke="#4d8dff" stroke-width="2"/><text x="662" y="58" font-size="19" fill="#f5f5f6" text-anchor="middle" font-weight="700">3. Rekordbox</text><text x="662" y="88" font-size="17" fill="#a9a9b3" text-anchor="middle" font-weight="400">jetzt erst öffnen</text></svg>
+<figcaption>Zuerst dieses Programm, dann Rekordbox</figcaption></figure>
+
+<h3 id="rbsettings">6. Zwei Einstellungen in Rekordbox</h3>
+<ol>
+  <li id="cuejog"><strong>Jogwheel:</strong> Öffne <strong>Voreinstellungen → Controller → Deck</strong>. <strong>Entferne</strong> im Teil <strong>JOG</strong> den Haken bei „Nach dem Einschalten der Cue-Taste und dem Drehen des Jog kehrt der Track zum Cue-Punkt zurück und pausiert.“ Mit dem Haken springt der Track beim Scratchen zurück.</li>
+  <li><strong>Ton:</strong> Öffne <strong>Voreinstellungen → Audio</strong>. Wähle als Gerät <strong>DJControl Inpulse 500 ASIO</strong>. Alle Werte stehen in <a href="#audio">Abschnitt 2.1</a>.</li>
+</ol>
+<figure id="bild6">
+<svg viewBox="0 0 800 168" role="img" aria-label="Der Haken bei JOG ist entfernt"><rect x="0" y="0" width="800" height="168" rx="12" fill="#17171a"/><text x="30" y="42" font-size="19" fill="#ffb454" text-anchor="start" font-weight="700">Voreinstellungen  →  Controller  →  Deck  →  JOG</text><rect x="20" y="62" width="760" height="86" rx="10" fill="#26262b"/><rect x="42" y="92" width="26" height="26" rx="4" fill="#17171a" stroke="#f5f5f6" stroke-width="2"/><text x="88" y="100" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">Nach dem Einschalten der Cue-Taste und dem Drehen des Jog</text><text x="88" y="126" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">kehrt der Track zum Cue-Punkt zurück und pausiert.</text><text x="764" y="140" font-size="16" fill="#3ddc84" text-anchor="end" font-weight="700">Kästchen leer = richtig</text></svg>
+<figcaption>Zeichnung: So muss die Einstellung stehen</figcaption></figure>
+<p><strong>Das war alles. Lade einen Track und leg los.</strong></p>
+
+<nav aria-label="Inhaltsverzeichnis">
+<strong>Mehr im Einzelnen</strong>
+<ol start="0">
+  <li style="list-style:none"><a href="#besonderes">Das Besondere</a></li>
+  <li value="1"><a href="#fenster">Das Fenster</a></li>
+  <li><a href="#einrichten">Ton und Lautstärke</a></li>
+  <li><a href="#bedienung">Tasten und Jogwheels</a></li>
+  <li><a href="#pads">Pads</a></li>
+  <li><a href="#guide">Beatmatch Guide</a></li>
+  <li><a href="#lichter">Lichter</a></li>
+  <li><a href="#probleme">Wenn etwas nicht geht</a></li>
+  <li><a href="#version">Rekordbox-Version</a></li>
+  <li><a href="#entfernen">Aktualisieren und entfernen</a></li>
+  <li><a href="#herkunft">Herkunft und Lizenz</a></li>
+</ol>
+</nav>
+
+<h3 id="voraussetzungen">Das brauchst du</h3>
+<ul>
+  <li>Windows 10 (ab Version 1803) oder Windows 11, 64 Bit</li>
+  <li>Rekordbox <strong>7.3.0</strong> oder <strong>7.2.14</strong>. Andere Versionen gehen auch, ohne ein paar Extras, siehe <a href="#version">Abschnitt 8</a>.</li>
+  <li>Einen Rekordbox-Plan: Neue Nutzer bekommen 30 Tage Testzeit. Danach brauchst du für den Hercules mindestens den <strong>Core-Plan</strong>.</li>
+  <li>Internet, um die beiden Treiber zu laden</li>
+</ul>
+
+<h2 id="besonderes">Das Besondere an diesem Programm</h2>
+<ul class="karten">
+  <li><a href="#pads"><strong>Pads, wie du sie willst</strong></a>14 Pad-Gruppen, frei auf acht Plätze je Deck. Umstellen geht auch, während Musik läuft.</li>
+  <li><a href="#blaettern"><strong>Mehr als acht Pads</strong></a>Dieselbe Taste noch einmal drücken: 16 Hot Cues, 16 Pad-FX je Gruppe, 4 Sampler-Seiten. Rekordbox blättert am Bildschirm mit.</li>
+  <li><a href="#profile"><strong>Eigene Profile</strong></a>Speichere mehrere Belegungen, wechsle mit einem Klick und gib sie als Datei weiter. Eine Belegung nach Art des DDJ-FLX4 ist dabei.</li>
+  <li><a href="#lichter"><strong>Ring im Takt</strong></a>Der Ring um den Browser-Regler blinkt im Takt des Master-Decks. Der erste Beat ist rot.</li>
+  <li><a href="#guide"><strong>Beatmatch Guide mit Rekordbox</strong></a>Die Lichter am Hercules zeigen, welches Deck zu schnell oder zu langsam ist.</li>
+  <li><a href="#trackende"><strong>Warnung am Trackende</strong></a>Die Deck-Zahl blinkt ab 30 Sekunden vor dem Ende, ab 10 Sekunden schneller.</li>
+  <li><a href="#gutzuwissen"><strong>Pad-Farben aus Rekordbox</strong></a>Hot Cues und Samples leuchten in deinen Farben.</li>
+  <li><a href="#neuegruppen"><strong>Stems, Memory Cue, Active Censor</strong></a>Gesang ausschalten, Lesezeichen setzen oder ein Wort mit einem Effekt belegen, alles auf den Pads.</li>
+  <li><a href="#spulen"><strong>Schnelles Spulen</strong></a>SHIFT und Jogwheel: langsam drehen gibt kleine Sprünge, schnell drehen bis zu 24 Sekunden.</li>
+  <li><a href="#probleme"><strong>Kabel raus? Kein Problem</strong></a>Nach dem Wiederanstecken verbindet sich der Hercules von selbst und übernimmt die Stellung der Regler.</li>
+</ul>
+
+<h2 id="fenster">1. Das Fenster</h2>
+<ul>
+  <li><strong>Drei Kacheln</strong> oben zeigen Hercules, Brücke und Rekordbox. Stimmt etwas nicht, steht darunter, was hilft. Die <strong>Brücke</strong> ist der Teil des Programms, der im Hintergrund arbeitet.</li>
+  <li><strong>Start</strong> schaltet die Brücke ein. Derselbe Knopf heißt dann <strong>Stopp</strong>.</li>
+  <li><strong>Anleitung</strong> öffnet diese Datei.</li>
+  <li><strong>Reiter:</strong> <em>Pads</em> (Abschnitt 4), <em>Jogwheel</em> (Abschnitt 3), <em>Protokoll</em> (Meldungen und Fehlerbericht) und <em>Einrichtung</em>.</li>
+  <li>Alles wird sofort gespeichert. Es gibt keinen Knopf zum Speichern.</li>
+</ul>
+<h3>Beenden</h3>
+<p>Schließe zuerst Rekordbox, dann drücke <strong>Stopp</strong> oder schließe das Fenster. Alle Lichter am Hercules gehen aus. Das Programm schließt nie Rekordbox. Läuft Rekordbox noch, fragt das Fenster vorher.</p>
+<h3>Schalter im Reiter Einrichtung</h3>
+<ul>
+  <li><strong>Rekordbox gleich mit öffnen:</strong> Das Programm öffnet Rekordbox, sobald die Brücke bereit ist.</li>
+  <li><strong>Mit Windows starten:</strong> Das Programm startet klein, als Symbol neben der Uhr. Die Brücke startet, wenn der Hercules da ist. Ist der Schalter an, macht das X das Fenster nur klein. Zum Beenden klickst du mit der rechten Maustaste auf das Symbol und wählst <strong>Beenden</strong>.</li>
+</ul>
+<h3 id="rekordbox-wahl">Mehrere Rekordbox-Versionen</h3>
+<p>In der Zeile Rekordbox wählst du, welche das Programm öffnet. <strong>Automatisch</strong> nimmt die neueste. Fehlt deine, drücke <strong>Auswählen …</strong> und wähle die Datei <code>rekordbox.exe</code>, oder füge den Pfad ein und drücke <strong>Übernehmen</strong>. <strong>Aus Liste entfernen</strong> entfernt nur den Eintrag, nie eine Datei.</p>
+
+<h2 id="einrichten">2. Ton und Lautstärke</h2>
+<h3 id="audio">2.1 Audio</h3>
+<p>In Rekordbox unter <strong>Voreinstellungen → Audio</strong>:</p>
+<table>
+  <tr><th>Einstellung</th><th>Wert</th></tr>
+  <tr><td>Audiogerät</td><td><strong>DJControl Inpulse 500 ASIO</strong></td></tr>
+  <tr><td>Abtastrate</td><td>44100 Hz</td></tr>
+  <tr><td>Puffergröße</td><td>128. Knackt es, nimm 256.</td></tr>
+  <tr><td>Mixermodus</td><td>Intern</td></tr>
+  <tr><td>Eingänge</td><td>leer lassen</td></tr>
+  <tr><td>Master</td><td>Ausgang 1/2</td></tr>
+  <tr><td>Kopfhörer</td><td>Ausgang 3/4</td></tr>
+</table>
+<h3>2.2 Boxen und Kopfhörer</h3>
+<figure id="bild7">
+<svg viewBox="0 0 800 230" role="img" aria-label="Boxen und Kopfhörer am Hercules"><rect x="0" y="0" width="800" height="230" rx="12" fill="#17171a"/><rect x="300" y="60" width="200" height="110" rx="14" fill="#26262b" stroke="#ffb454" stroke-width="2"/><text x="400" y="110" font-size="22" fill="#f5f5f6" text-anchor="middle" font-weight="700">Hercules</text><text x="400" y="138" font-size="17" fill="#a9a9b3" text-anchor="middle" font-weight="400">Inpulse 500</text><rect x="20" y="75" width="170" height="80" rx="10" fill="#26262b"/><text x="105" y="122" font-size="22" fill="#f5f5f6" text-anchor="middle" font-weight="700">PC</text><path d="M190 115L288.0 115.0" stroke="#ffb454" stroke-width="4" fill="none"/><polygon points="298,115 285.4,108.9 285.4,121.1" fill="#ffb454"/><text x="244" y="102" font-size="15" fill="#a9a9b3" text-anchor="middle" font-weight="400">USB</text><rect x="610" y="20" width="170" height="80" rx="10" fill="#26262b"/><text x="695" y="67" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">Boxen</text><path d="M502 95L598.5 65.0" stroke="#ffb454" stroke-width="4" fill="none"/><polygon points="608,62 594.2,59.9 597.8,71.6" fill="#ffb454"/><text x="545" y="56" font-size="14" fill="#a9a9b3" text-anchor="middle" font-weight="400">MASTER OUT</text><rect x="610" y="130" width="170" height="80" rx="10" fill="#26262b"/><text x="695" y="177" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">Kopfhörer</text><path d="M502 135L598.5 165.0" stroke="#ffb454" stroke-width="4" fill="none"/><polygon points="608,168 597.8,158.4 594.2,170.1" fill="#ffb454"/></svg>
+<figcaption>Boxen und Kopfhörer gehören an den Hercules</figcaption></figure>
+<ul>
+  <li>Schließe die Boxen an <strong>MASTER OUT am Hercules</strong> an, nicht am PC. Sonst laufen Boxen und Kopfhörer nicht gleichzeitig.</li>
+  <li>Drehe in Rekordbox den <strong>Kopfhörer-MIX ganz nach links auf CUE</strong>. Gemischt wird am Hercules.</li>
+  <li>Drehe in Rekordbox den <strong>Master ganz auf</strong>. Die Lautstärke regelst du am Hercules.</li>
+</ul>
+<h3 id="lautstaerke">2.3 Lautstärke einstellen</h3>
+<ol>
+  <li>Öffne in Rekordbox <strong>Voreinstellungen → Controller → Mixer</strong>. Stelle den <strong>Headroom</strong> auf <strong>-3 dB</strong>. Die üblichen -9 dB sind leise. Lass <strong>Auto Gain</strong> an.</li>
+  <li>Lade einen lauten Track und öffne den Kanalfader.</li>
+  <li>Drehe den <strong>Gain-Regler (TRIM)</strong> am Hercules zurück, bis Rot nur noch kurz aufblitzt. Das ist etwa bei 11 Uhr.</li>
+  <li>Mach dasselbe beim zweiten Deck.</li>
+</ol>
+<p>Bleibt die Anzeige in Rekordbox rot, nimm weniger Headroom. Die Anzeige am Hercules zeigt die einzelnen Decks, nicht den Master.</p>
+
+<h2 id="bedienung">3. Tasten und Jogwheels</h2>
+<p>„SHIFT“ heißt: die SHIFT-Taste dieses Decks halten.</p>
+<figure id="jogzonen">
+<svg viewBox="0 0 800 340" role="img" aria-label="Oberseite und Rand des Jogwheels"><rect x="0" y="0" width="800" height="340" rx="12" fill="#17171a"/><circle cx="200" cy="170" r="140" fill="#26262b" stroke="#4d8dff" stroke-width="22"/><circle cx="200" cy="170" r="104" fill="#34343b" stroke="#ffb454" stroke-width="3"/><text x="200" y="165" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">Oberseite</text><text x="200" y="191" font-size="18" fill="#ffb454" text-anchor="middle" font-weight="400">Scratch</text><path d="M318 72L420.1 61.1" stroke="#4d8dff" stroke-width="4" fill="none"/><polygon points="430,60 416.8,55.3 418.1,67.4" fill="#4d8dff"/><text x="442" y="58" font-size="20" fill="#4d8dff" text-anchor="start" font-weight="700">Rand</text><text x="442" y="84" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">Tempo kurz ändern (Anschieben)</text><path d="M306 170L420.0 170.0" stroke="#ffb454" stroke-width="4" fill="none"/><polygon points="430,170 417.4,163.9 417.4,176.1" fill="#ffb454"/><text x="442" y="160" font-size="20" fill="#ffb454" text-anchor="start" font-weight="700">Oberseite, Vinyl an</text><text x="442" y="186" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">Scratchen</text><rect x="430" y="226" width="86" height="40" rx="8" fill="#44444d"/><text x="473" y="252" font-size="17" fill="#f5f5f6" text-anchor="middle" font-weight="700">SHIFT</text><text x="530" y="243" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">+ Oberseite: spulen</text><text x="530" y="269" font-size="17" fill="#f5f5f6" text-anchor="start" font-weight="400">+ Rand: fein verschieben</text></svg>
+<figcaption>Oberseite und Rand tun Verschiedenes</figcaption></figure>
+<table>
+  <tr><th>Bereich</th><th>Bedienelement</th><th>Wirkung in Rekordbox</th></tr>
+  <tr><td rowspan="3">Jogwheels</td><td>Oberseite berühren und drehen (Vinyl an)</td><td>Scratch</td></tr>
+  <tr><td>Am Rand drehen</td><td>Tempo kurz verändern (Pitch Bend)</td></tr>
+  <tr><td>SHIFT + Oberseite oder Rand</td><td>Durch den Track spulen bzw. fein verschieben</td></tr>
+  <tr><td>Vinyl</td><td>VINYL-Taste</td><td>Vinyl-Modus an/aus. Ohne ihn scratcht die Oberseite nicht.</td></tr>
+  <tr><td rowspan="5">Transport</td><td>PLAY/PAUSE</td><td>Abspielen / Pause</td></tr>
+  <tr><td>CUE</td><td>Cue-Punkt</td></tr>
+  <tr><td>SHIFT + CUE</td><td>Zum Anfang des Tracks</td></tr>
+  <tr><td>SYNC</td><td>Sync einschalten</td></tr>
+  <tr><td>SHIFT + SYNC</td><td>Dieses Deck zum Master machen</td></tr>
+  <tr><td rowspan="5">Loops und Funktionen</td><td>SLIP</td><td>Slip-Modus (SHIFT: Slip Reverse)</td></tr>
+  <tr><td>QUANTIZE</td><td>Quantize an/aus</td></tr>
+  <tr><td>SHIFT + QUANTIZE</td><td>Master Tempo (Tonhöhe halten)</td></tr>
+  <tr><td>Loop IN / Loop OUT</td><td>Anfang / Ende des Loops setzen (SHIFT: Loop neu starten bzw. Reloop/Exit)</td></tr>
+  <tr><td>Loop-Drehregler</td><td>Drehen: Loop halbieren oder verdoppeln. Drücken: automatischer Loop.</td></tr>
+  <tr><td rowspan="2">Effekte</td><td>FX-Tasten 1 und 2</td><td>Effekt an/aus (SHIFT: Effekt wählen)</td></tr>
+  <tr><td>FX-Tasten 3 und 4</td><td>Effekteinheit einem Deck geben (SHIFT: dem anderen Deck)</td></tr>
+  <tr><td>Mixer</td><td>Fader, Gain, EQ, Filter, Crossfader</td><td>Wie beschriftet. Der Schalter ändert die Kurve des Crossfaders.</td></tr>
+  <tr><td rowspan="4">Browser</td><td>Browser-Regler drehen</td><td>In der Liste blättern (SHIFT: Zoom der Wellenform)</td></tr>
+  <tr><td>Browser-Regler drücken</td><td>„Vorwärts“ in Rekordbox</td></tr>
+  <tr><td>LOAD 1 / LOAD 2</td><td>Track in Deck 1 / 2 laden</td></tr>
+  <tr><td>SHIFT + LOAD</td><td>Liste sortieren (Deck 1: BPM, Deck 2: Titel)</td></tr>
+  <tr><td>Kopfhörer</td><td>CUE-Tasten der Decks und des Masters</td><td>Im Kopfhörer vorhören</td></tr>
+</table>
+<p>Master-Lautstärke, Kopfhörer-Lautstärke und der Cue/Master-Mix wirken im Hercules selbst. Die Regler in Rekordbox bewegen sich nicht mit.</p>
+<p>Beim Start von Rekordbox übernimmt das Programm die Stellung aller Fader und Regler. Stimmt einer nicht, bewege ihn ein wenig.</p>
+<h3 id="spulen">Spulgeschwindigkeit und Anschieben</h3>
+<p>Im Reiter <strong>Jogwheel</strong> gibt es zwei Regler. 100 Prozent ist der Standard. Keiner verändert das Scratchen.</p>
+<ul>
+  <li><strong>Spulen mit SHIFT + Oberseite:</strong> Langsames Drehen gibt kleine Sprünge, schnelles große. Ein höherer Wert bringt die großen Sprünge früher.</li>
+  <li><strong>Anschieben am Rand:</strong> wie stark das Drehen am Rand das Tempo verändert.</li>
+</ul>
+
+<figure id="jogreiter"><img src="docs/bilder/jogwheel-de.png" width="956" height="680" alt="Der Reiter Jogwheel">
+<figcaption>Der Reiter Jogwheel</figcaption></figure>
+
+<h2 id="pads">4. Pads</h2>
+<p>Jedes Deck hat acht Pads und vier Modus-Tasten. Jede Taste hat zwei Plätze: normal und mit gehaltenem SHIFT. Im Reiter <strong>Pads</strong> wählst du, welche Pad-Gruppe auf welchem Platz liegt. Das gilt für beide Decks und wirkt sofort. Das ist der Standard:</p>
+<table>
+  <tr><th>Taste</th><th>Ohne SHIFT</th><th>Mit SHIFT</th></tr>
+  <tr><td>HOT CUE</td><td>Hot Cue</td><td>Slicer Loop</td></tr>
+  <tr><td>LOOP</td><td>Pad FX 1</td><td>Pad FX 2</td></tr>
+  <tr><td>SLICER</td><td>Beat Jump</td><td>Slicer</td></tr>
+  <tr><td>SAMPLER</td><td>Sampler</td><td>Sampler</td></tr>
+</table>
+<figure id="bild8"><img src="docs/bilder/pads-de.png" width="956" height="718" alt="Der Reiter Pads: Der orange Rahmen zeigt die Taste, die du gerade gedrückt hast">
+<figcaption>Der Reiter Pads: Der orange Rahmen zeigt die Taste, die du gerade gedrückt hast</figcaption></figure>
+<h3 id="neuegruppen">Was die Gruppen tun</h3>
+<table>
+  <tr><th>Gruppe</th><th>Pads</th><th>SHIFT + Pad</th></tr>
+  <tr><td>Hot Cue</td><td>Hot Cue setzen oder dorthin springen</td><td>Hot Cue löschen</td></tr>
+  <tr><td>Pad FX 1, Pad FX 2</td><td>Effekt, solange du das Pad hältst</td><td>Die unteren 8 Effekte</td></tr>
+  <tr><td>Beat Jump</td><td>Um Beats springen, siehe unten</td><td>–</td></tr>
+  <tr><td>Sampler</td><td>Sample starten</td><td>Sample stoppen</td></tr>
+  <tr><td>Slicer, Slicer Loop</td><td>Slicer von Rekordbox</td><td>Slicer: Pad 5 und 6 verschieben den Bereich</td></tr>
+  <tr><td>Beat Loop 1</td><td>Kurze Loops, 1/64 bis 2 Beats (grün)</td><td>Lange Loops, 4 bis 512 Beats</td></tr>
+  <tr><td>Beat Loop 2</td><td>Lange Loops, 4 bis 512 Beats (blau)</td><td>Kurze Loops</td></tr>
+  <tr><td>Keyboard</td><td>Einen Hot Cue in acht Tonhöhen spielen. Wähle vorher in Rekordbox einen Hot Cue.</td><td>Acht weitere</td></tr>
+  <tr><td>Key Shift</td><td>Tonart in acht Stufen ändern</td><td>Acht weitere</td></tr>
+  <tr><td>Stems</td><td>Pad 1 bis 4: Gesang, Instrumente, Bass, Drums an/aus. Pad 5 bis 8: Effekt darauf (beide Decks).</td><td>Effekt-Reihe</td></tr>
+  <tr><td>Memory Cue</td><td>Pad 1 zurück, Pad 2 vor, Pad 3 speichern, Pad 4 löschen</td><td>dasselbe</td></tr>
+  <tr><td>Active Censor</td><td>Pad 1 bis 4: Effekt. 5 IN, 6 OUT, 7 CLEAR, 8 ON/OFF</td><td>dasselbe</td></tr>
+</table>
+<figure id="beatloop">
+<svg viewBox="0 0 800 196" role="img" aria-label="Beat Loop"><rect x="0" y="0" width="800" height="196" rx="12" fill="#17171a"/><text x="30" y="40" font-size="18" fill="#3ddc84" text-anchor="start" font-weight="700">Beat Loop 1</text><rect x="30" y="56" width="78" height="56" rx="8" fill="#3ddc84"/><text x="69.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">1/64</text><rect x="118" y="56" width="78" height="56" rx="8" fill="#3ddc84"/><text x="157.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">1/32</text><rect x="206" y="56" width="78" height="56" rx="8" fill="#3ddc84"/><text x="245.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">1/16</text><rect x="294" y="56" width="78" height="56" rx="8" fill="#3ddc84"/><text x="333.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">1/8</text><rect x="30" y="122" width="78" height="56" rx="8" fill="#3ddc84"/><text x="69.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">1/4</text><rect x="118" y="122" width="78" height="56" rx="8" fill="#3ddc84"/><text x="157.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">1/2</text><rect x="206" y="122" width="78" height="56" rx="8" fill="#3ddc84"/><text x="245.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">1</text><rect x="294" y="122" width="78" height="56" rx="8" fill="#3ddc84"/><text x="333.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">2</text><text x="420" y="40" font-size="18" fill="#4d8dff" text-anchor="start" font-weight="700">Beat Loop 2</text><rect x="420" y="56" width="78" height="56" rx="8" fill="#4d8dff"/><text x="459.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">4</text><rect x="508" y="56" width="78" height="56" rx="8" fill="#4d8dff"/><text x="547.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">8</text><rect x="596" y="56" width="78" height="56" rx="8" fill="#4d8dff"/><text x="635.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">16</text><rect x="684" y="56" width="78" height="56" rx="8" fill="#4d8dff"/><text x="723.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">32</text><rect x="420" y="122" width="78" height="56" rx="8" fill="#4d8dff"/><text x="459.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">64</text><rect x="508" y="122" width="78" height="56" rx="8" fill="#4d8dff"/><text x="547.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">128</text><rect x="596" y="122" width="78" height="56" rx="8" fill="#4d8dff"/><text x="635.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">256</text><rect x="684" y="122" width="78" height="56" rx="8" fill="#4d8dff"/><text x="723.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">512</text></svg>
+<figcaption>Beat Loop: Grün sind kurze Loops, Blau sind lange (in Beats)</figcaption></figure>
+<figure id="stems">
+<svg viewBox="0 0 800 170" role="img" aria-label="Stems"><rect x="0" y="0" width="800" height="170" rx="12" fill="#17171a"/><rect x="30" y="24" width="100" height="56" rx="8" fill="#3ddc84"/><text x="80.0" y="58.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">Vocal</text><rect x="140" y="24" width="100" height="56" rx="8" fill="#ff4d4d"/><text x="190.0" y="58.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">Inst.</text><rect x="250" y="24" width="100" height="56" rx="8" fill="#ff6ec7"/><text x="300.0" y="58.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">Bass</text><rect x="360" y="24" width="100" height="56" rx="8" fill="#8f7bff"/><text x="410.0" y="58.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">Drums</text><rect x="30" y="90" width="100" height="56" rx="8" fill="#3ddc84"/><text x="80.0" y="124.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">FX</text><rect x="140" y="90" width="100" height="56" rx="8" fill="#ff4d4d"/><text x="190.0" y="124.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">FX</text><rect x="250" y="90" width="100" height="56" rx="8" fill="#ff6ec7"/><text x="300.0" y="124.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">FX</text><rect x="360" y="90" width="100" height="56" rx="8" fill="#8f7bff"/><text x="410.0" y="124.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">FX</text><text x="490" y="58" font-size="18" fill="#f5f5f6" text-anchor="start" font-weight="700">Oben: Teil an / aus</text><text x="490" y="124" font-size="18" fill="#f5f5f6" text-anchor="start" font-weight="700">Unten: Effekt auf diesen Teil</text></svg>
+<figcaption>Stems: Gesang, Instrumente, Bass und Drums einzeln schalten</figcaption></figure>
+<h3 id="blaettern">Seiten</h3>
+<p>Manche Gruppen haben mehrere Seiten. <strong>Drücke dieselbe Modus-Taste noch einmal</strong>, dann kommt die nächste Seite. Nach der letzten kommt wieder Seite 1.</p>
+<figure id="seiten">
+<svg viewBox="0 0 800 196" role="img" aria-label="Zweite Seite der Hot Cues"><rect x="0" y="0" width="800" height="196" rx="12" fill="#17171a"/><text x="30" y="40" font-size="18" fill="#f5f5f6" text-anchor="start" font-weight="700">Seite 1</text><rect x="30" y="56" width="72" height="56" rx="8" fill="#3ddc84"/><text x="66.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">A</text><rect x="112" y="56" width="72" height="56" rx="8" fill="#ff9f43"/><text x="148.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">B</text><rect x="194" y="56" width="72" height="56" rx="8" fill="#ff4d4d"/><text x="230.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">C</text><rect x="276" y="56" width="72" height="56" rx="8" fill="#4d8dff"/><text x="312.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">D</text><rect x="30" y="122" width="72" height="56" rx="8" fill="#ff6ec7"/><text x="66.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">E</text><rect x="112" y="122" width="72" height="56" rx="8" fill="#8f7bff"/><text x="148.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">F</text><rect x="194" y="122" width="72" height="56" rx="8" fill="#ffd277"/><text x="230.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">G</text><rect x="276" y="122" width="72" height="56" rx="8" fill="#45d9d9"/><text x="312.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">H</text><text x="452" y="40" font-size="18" fill="#f5f5f6" text-anchor="start" font-weight="700">Seite 2</text><rect x="452" y="56" width="72" height="56" rx="8" fill="#3ddc84"/><text x="488.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">I</text><rect x="534" y="56" width="72" height="56" rx="8" fill="#ff9f43"/><text x="570.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">J</text><rect x="616" y="56" width="72" height="56" rx="8" fill="#ff4d4d"/><text x="652.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">K</text><rect x="698" y="56" width="72" height="56" rx="8" fill="#4d8dff"/><text x="734.0" y="90.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">L</text><rect x="452" y="122" width="72" height="56" rx="8" fill="#ff6ec7"/><text x="488.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">M</text><rect x="534" y="122" width="72" height="56" rx="8" fill="#8f7bff"/><text x="570.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">N</text><rect x="616" y="122" width="72" height="56" rx="8" fill="#ffd277"/><text x="652.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">O</text><rect x="698" y="122" width="72" height="56" rx="8" fill="#45d9d9"/><text x="734.0" y="156.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">P</text><path d="M355 117L433.0 117.0" stroke="#ffb454" stroke-width="4" fill="none"/><polygon points="443,117 430.4,110.9 430.4,123.1" fill="#ffb454"/><text x="399" y="96" font-size="14" fill="#ffb454" text-anchor="middle" font-weight="700">HOT CUE</text><text x="399" y="146" font-size="14" fill="#a9a9b3" text-anchor="middle" font-weight="400">noch einmal</text></svg>
+<figcaption>Dieselbe Modus-Taste noch einmal: aus A bis H wird I bis P (Farben als Beispiel)</figcaption></figure>
+<table>
+  <tr><th>Gruppe</th><th>Seiten</th></tr>
+  <tr><td>Hot Cue</td><td>2: A bis H und I bis P</td></tr>
+  <tr><td>Pad FX 1, Pad FX 2</td><td>2: Effekt 1 bis 8 und 9 bis 16</td></tr>
+  <tr><td>Beat Loop</td><td>2: Grün = kurz, Blau = lang</td></tr>
+  <tr><td>Sampler</td><td>4, dieselbe Seite für beide Decks</td></tr>
+  <tr><td>Key Shift</td><td>4</td></tr>
+  <tr><td>Keyboard</td><td>5</td></tr>
+  <tr><td>Beat Jump</td><td>9</td></tr>
+</table>
+<p>Zwei Schalter im Reiter Pads unter <strong>Seiten</strong>:</p>
+<ul>
+  <li><strong>Nächste Seite mit derselben Modus-Taste:</strong> schaltet das Blättern an oder aus.</li>
+  <li><strong>Rekordbox blättert mit:</strong> Der Bildschirm zeigt dieselbe Seite wie die Pads.</li>
+</ul>
+<p>Blätterst du bei Keyboard oder Key Shift mit der Maus, sieht das Programm das nicht. Der Weg zurück auf Seite 1 kommt dann einmal zu früh oder zu spät.</p>
+<h3 id="profile">Profile</h3>
+<p>Ein Profil enthält deine Pad-Gruppen, die zwei Schalter und beide Regler für das Jogwheel. <strong>Standard</strong> und <strong>DDJ-FLX4</strong> sind fest. Änderst du eines davon, bekommst du eine eigene Kopie.</p>
+<ul>
+  <li>Wähle ein Profil in der Liste. Es gilt sofort.</li>
+  <li><strong>+</strong> macht aus den jetzigen Einstellungen ein neues Profil.</li>
+  <li><strong>•••</strong> benennt um, löscht, exportiert oder importiert ein Profil.</li>
+</ul>
+<h3 id="memorycue">Memory Cue benutzen</h3>
+<p>Ein Memory Cue ist ein Lesezeichen im Track. So setzt du einen:</p>
+<ol>
+  <li>Drücke Pause und drehe an die Stelle.</li>
+  <li>Drücke die <strong>große CUE-Taste</strong> (gelber Marker).</li>
+  <li>Drücke <strong>Pad 3</strong> (roter Marker). Gespeichert wird der Cue-Punkt, nicht die Stelle, an der der Track steht.</li>
+</ol>
+<p><strong>Pad 4</strong> löscht den Memory Cue, auf dem du stehst. Rekordbox zeigt dabei den Reiter HOT CUE. Das ist richtig so.</p>
+<h3 id="activecensor">Active Censor benutzen</h3>
+<p>Active Censor legt einen Effekt auf einen Teil des Tracks, zum Beispiel auf ein Wort. Wähle den Effekt mit Pad 1 bis 4 (Rev Roll, Trans, Echo, V.Brake). Drücke bei laufendem Track Pad 5 am Anfang und Pad 6 am Ende. Leuchtet Pad 5 oder 6 hell, verschiebst du gerade dieses Ende. Drücke noch einmal, dann ist es fertig.</p>
+<h3>Beat Jump: Sprungweiten</h3>
+<p>So sieht eine der neun Seiten aus. Die anderen haben andere Weiten.</p>
+<figure id="beatjump">
+<svg viewBox="0 0 800 170" role="img" aria-label="Beat Jump"><rect x="0" y="0" width="800" height="170" rx="12" fill="#17171a"/><rect x="30" y="24" width="100" height="56" rx="8" fill="#ff9f43"/><text x="80.0" y="58.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">◀ 4</text><rect x="140" y="24" width="100" height="56" rx="8" fill="#ff9f43"/><text x="190.0" y="58.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">4 ▶</text><rect x="250" y="24" width="100" height="56" rx="8" fill="#ff4d4d"/><text x="300.0" y="58.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">◀ 8</text><rect x="360" y="24" width="100" height="56" rx="8" fill="#ff4d4d"/><text x="410.0" y="58.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">8 ▶</text><rect x="30" y="90" width="100" height="56" rx="8" fill="#ff4d4d"/><text x="80.0" y="124.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">◀ 16</text><rect x="140" y="90" width="100" height="56" rx="8" fill="#ff4d4d"/><text x="190.0" y="124.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">16 ▶</text><rect x="250" y="90" width="100" height="56" rx="8" fill="#ff9f43"/><text x="300.0" y="124.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">◀ 32</text><rect x="360" y="90" width="100" height="56" rx="8" fill="#ff9f43"/><text x="410.0" y="124.0" font-size="16" fill="#111" text-anchor="middle" font-weight="700">32 ▶</text><text x="490" y="58" font-size="18" fill="#f5f5f6" text-anchor="start" font-weight="700">◀ zurück   ▶ vor</text><text x="490" y="124" font-size="18" fill="#f5f5f6" text-anchor="start" font-weight="700">Zahl = Beats</text></svg>
+<figcaption>Beat Jump: eine von neun Seiten</figcaption></figure>
+<table>
+  <tr><th>Pad</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr>
+  <tr><td>Sprung</td><td>4 zurück</td><td>4 vor</td><td>8 zurück</td><td>8 vor</td><td>16 zurück</td><td>16 vor</td><td>32 zurück</td><td>32 vor</td></tr>
+</table>
+<h3 id="gutzuwissen">Gut zu wissen</h3>
+<ul>
+  <li>Die Pad-Farben kommen aus Rekordbox. Hell = aktiv, schwach = da, aber nicht aktiv, dunkel = leer.</li>
+  <li>Hast du im Fenster eine Gruppe geändert, drücke einmal ihre Modus-Taste.</li>
+  <li>Auf den Plätzen mit SHIFT blinkt die Modus-Lampe. Das macht der Hercules selbst.</li>
+  <li>Hot Cues, die nur spielen, solange du das Pad hältst: Setze in Rekordbox unter <strong>Voreinstellungen → Controller → Deck</strong>, Teil <strong>HOT CUE</strong>, den Haken bei „Während der Pause wird die GATE Wiedergabe angewendet.“</li>
+</ul>
+
+<h2 id="guide">5. Beatmatch Guide</h2>
+<p>Die Lichter zeigen dir, wie du zwei Tracks angleichst. Die <strong>Guide-Taste</strong> am Hercules schaltet sie an (rot) und aus (dunkel).</p>
+<figure id="guidebild">
+<svg viewBox="0 0 800 190" role="img" aria-label="Beatmatch Guide"><rect x="0" y="0" width="800" height="190" rx="12" fill="#17171a"/><rect x="20" y="20" width="144" height="150" rx="10" fill="#26262b"/><circle cx="92" cy="64" r="32" fill="#17171a" stroke="#d9d9df" stroke-width="4"/><text x="92" y="71" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">▲</text><text x="92" y="126" font-size="17" fill="#f5f5f6" text-anchor="middle" font-weight="700">Zu schnell</text><text x="92" y="151" font-size="15" fill="#a9a9b3" text-anchor="middle" font-weight="400">langsamer machen</text><rect x="174" y="20" width="144" height="150" rx="10" fill="#26262b"/><circle cx="246" cy="64" r="32" fill="#17171a" stroke="#d9d9df" stroke-width="4"/><text x="246" y="71" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">▼</text><text x="246" y="126" font-size="17" fill="#f5f5f6" text-anchor="middle" font-weight="700">Zu langsam</text><text x="246" y="151" font-size="15" fill="#a9a9b3" text-anchor="middle" font-weight="400">schneller machen</text><rect x="328" y="20" width="144" height="150" rx="10" fill="#26262b"/><circle cx="400" cy="64" r="32" fill="#17171a" stroke="#d9d9df" stroke-width="4"/><text x="400" y="71" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">FWD</text><text x="400" y="126" font-size="17" fill="#f5f5f6" text-anchor="middle" font-weight="700">Liegt zurück</text><text x="400" y="151" font-size="15" fill="#a9a9b3" text-anchor="middle" font-weight="400">Jog vorwärts</text><rect x="482" y="20" width="144" height="150" rx="10" fill="#26262b"/><circle cx="554" cy="64" r="32" fill="#17171a" stroke="#d9d9df" stroke-width="4"/><text x="554" y="71" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">REV</text><text x="554" y="126" font-size="17" fill="#f5f5f6" text-anchor="middle" font-weight="700">Liegt vorn</text><text x="554" y="151" font-size="15" fill="#a9a9b3" text-anchor="middle" font-weight="400">Jog rückwärts</text><rect x="636" y="20" width="144" height="150" rx="10" fill="#26262b"/><circle cx="708" cy="64" r="32" fill="#17171a" stroke="#3ddc84" stroke-width="4"/><text x="708" y="71" font-size="20" fill="#3ddc84" text-anchor="middle" font-weight="700">OK</text><text x="708" y="126" font-size="17" fill="#f5f5f6" text-anchor="middle" font-weight="700">Es passt</text><text x="708" y="151" font-size="15" fill="#a9a9b3" text-anchor="middle" font-weight="400">nichts tun</text></svg>
+<figcaption>Zeichnung: was die Lichter am Deck bedeuten</figcaption></figure>
+<ul>
+  <li><strong>Pfeil oben:</strong> Dieses Deck ist zu schnell. Mach es langsamer.</li>
+  <li><strong>Pfeil unten:</strong> Dieses Deck ist zu langsam. Mach es schneller.</li>
+  <li><strong>FWD:</strong> Drehe das Jogwheel vorwärts. <strong>REV:</strong> Drehe es rückwärts.</li>
+  <li><strong>Grün:</strong> Es passt.</li>
+</ul>
+<p>Der Guide benutzt das <strong>Beatgrid</strong> von Rekordbox. Ist ein Grid falsch, klingt es trotz Grün nicht richtig. Berichtige dann das Grid in Rekordbox.</p>
+
+<h2 id="lichter">6. Lichter</h2>
+<figure id="ring">
+<svg viewBox="0 0 800 160" role="img" aria-label="Ring um den Browser-Regler"><rect x="0" y="0" width="800" height="160" rx="12" fill="#17171a"/><circle cx="70" cy="72" r="34" fill="#17171a" stroke="#ff4d4d" stroke-width="12"/><text x="70" y="79" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">1</text><circle cx="190" cy="72" r="34" fill="#17171a" stroke="#4d8dff" stroke-width="12"/><text x="190" y="79" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">2</text><circle cx="310" cy="72" r="34" fill="#17171a" stroke="#4d8dff" stroke-width="12"/><text x="310" y="79" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">3</text><circle cx="430" cy="72" r="34" fill="#17171a" stroke="#4d8dff" stroke-width="12"/><text x="430" y="79" font-size="20" fill="#f5f5f6" text-anchor="middle" font-weight="700">4</text><text x="250" y="140" font-size="17" fill="#a9a9b3" text-anchor="middle" font-weight="400">Takt des Master-Decks</text><circle cx="640" cy="72" r="34" fill="#17171a" stroke="#3ddc84" stroke-width="12"/><text x="640" y="140" font-size="17" fill="#a9a9b3" text-anchor="middle" font-weight="400">kurz: Track geladen</text></svg>
+<figcaption>Der Ring um den Browser-Regler</figcaption></figure>
+<figure id="trackende">
+<svg viewBox="0 0 800 130" role="img" aria-label="Die Deck-Zahl warnt vor dem Ende"><rect x="0" y="0" width="800" height="130" rx="12" fill="#17171a"/><rect x="30" y="60" width="740" height="26" rx="4" fill="#3ddc84" fill-opacity=".8"/><rect x="430" y="60" width="220" height="26" rx="0" fill="#ff9f43"/><rect x="650" y="60" width="120" height="26" rx="4" fill="#ff4d4d"/><text x="230" y="48" font-size="17" fill="#f5f5f6" text-anchor="middle" font-weight="400">Zahl leuchtet</text><text x="540" y="48" font-size="17" fill="#ff9f43" text-anchor="middle" font-weight="700">blinkt langsam</text><text x="710" y="48" font-size="17" fill="#ff4d4d" text-anchor="middle" font-weight="700">schnell</text><text x="430" y="112" font-size="16" fill="#a9a9b3" text-anchor="middle" font-weight="400">30 s</text><text x="650" y="112" font-size="16" fill="#a9a9b3" text-anchor="middle" font-weight="400">10 s</text><text x="770" y="112" font-size="16" fill="#a9a9b3" text-anchor="end" font-weight="400">Ende</text></svg>
+<figcaption>Die Deck-Zahl warnt dich vor dem Ende des Tracks</figcaption></figure>
+<table>
+  <tr><th>Licht</th><th>Bedeutung</th></tr>
+  <tr><td>Ring um den Browser-Regler</td><td>Folgt dem Takt des Master-Decks: Beat 1 rot, Beat 2 bis 4 blau. Kurz grün: Ein Track wurde geladen.</td></tr>
+  <tr><td>Decknummern 1 und 2</td><td>An, wenn der Track läuft und der Fader offen ist. Sie blinken ab 30 Sekunden vor dem Ende, schneller ab 10 Sekunden.</td></tr>
+  <tr><td>Quantize, Vinyl, Play, CUE, SYNC</td><td>Zeigen den Zustand in Rekordbox.</td></tr>
+</table>
+
+<h2 id="probleme">7. Wenn etwas nicht geht</h2>
+<table>
+  <tr><th>Problem</th><th>Lösung</th></tr>
+  <tr><td>In Rekordbox reagiert nichts</td><td>Rekordbox wurde vor der Brücke gestartet. Schließe Rekordbox, drücke in diesem Programm <strong>Start</strong>, warte auf „Läuft“, öffne Rekordbox wieder.</td></tr>
+  <tr><td>Tempofader, Decknummern, Quantize oder einige Pad-Gruppen tun nichts</td><td>Das Mapping fehlt. Importiere es: <a href="#mapping">Schritt 4</a>. Die Zeile Mapping im Reiter Einrichtung muss ein grünes Häkchen haben.</td></tr>
+  <tr><td>Rekordbox sagt „Sie können die Zuweisung für diesen MIDI-Code nicht ändern.“</td><td>Du hast eigene Zeilen mit demselben MIDI-Code angelegt (Anfang 9C oder 9F). Lösche sie und importiere noch einmal.</td></tr>
+  <tr><td>Der Track springt beim Scratchen zurück, oder das Jogwheel reagiert ohne Vinyl nicht</td><td>Entferne den Haken aus <a href="#cuejog">Schritt 6</a>.</td></tr>
+  <tr><td>Scratchen fühlt sich verzögert an</td><td>Stelle die Puffergröße auf 128 (<a href="#audio">Abschnitt 2.1</a>).</td></tr>
+  <tr><td>Der Ton knackt</td><td>Stelle die Puffergröße auf 256.</td></tr>
+  <tr><td>Zu leise, oder die Anzeige ist oft rot</td><td>Siehe <a href="#lautstaerke">Abschnitt 2.3</a>.</td></tr>
+  <tr><td>„Hercules getrennt“</td><td>Prüfe USB-Kabel und Strom. Die Brücke verbindet sich nach etwa 4 Sekunden von selbst wieder. Rekordbox kann offen bleiben.</td></tr>
+  <tr><td>„Eine andere Fassung von ‚Inpulse 500 Bridge Rekordbox‘ ist schon offen“</td><td>Es geht immer nur eine. Schließe die andere. Vielleicht ist sie klein, als Symbol neben der Uhr.</td></tr>
+  <tr><td>Meldung „… is already in use“</td><td>Schließe Rekordbox und dieses Programm und starte neu. Zuerst die Brücke.</td></tr>
+  <tr><td>Das Fenster öffnet sich nicht</td><td>Hast du die ganze ZIP-Datei entpackt? Kommt eine Meldung, stehen Einzelheiten in <code>%LOCALAPPDATA%\RekordJog\window-errors.txt</code>.</td></tr>
+  <tr><td>Windows bietet kein „Trotzdem ausführen“ an</td><td>Manche PCs erlauben nur signierte Programme, zum Beispiel mit der Smart App Control in Windows 11. Dort läuft das Programm nicht. Schalte den Schutz nicht nur dafür aus.</td></tr>
+  <tr><td>Sampler-Pads haben alle dieselbe Farbe</td><td>Die Datei <code>stored-colors\library-key.txt</code> fehlt. Alles andere geht auch ohne sie.</td></tr>
+</table>
+<h3 id="absturz">Nach einem Absturz</h3>
+<p>Endet die Brücke plötzlich, läuft die Musik weiter, aber der Hercules tut nichts mehr. Lichter können an bleiben, und ein gehaltener Pad-Effekt kann hängen. Mach das:</p>
+<ol>
+  <li>Hängt ein Effekt, schalte ihn mit der Maus in Rekordbox aus.</li>
+  <li>Wenn du die Musik anhalten kannst: Schließe Rekordbox.</li>
+  <li>Drücke in diesem Programm <strong>Start</strong>. Ist das Fenster weg, öffne vorher <strong>Inpulse 500 Bridge Rekordbox.exe</strong> neu. Warte auf „Läuft“.</li>
+  <li>Öffne Rekordbox wieder.</li>
+</ol>
+<p>Ohne Neustart von Rekordbox geht es nicht: Es findet die Anschlüsse der Brücke nur beim Start.</p>
+<h3 id="fehlerbericht">Fehlerbericht</h3>
+<p>Im Reiter <strong>Protokoll</strong> legt <strong>Fehlerbericht erstellen</strong> eine ZIP-Datei auf deinen Desktop. <strong>Es wird nichts gesendet.</strong> Du entscheidest, wer sie bekommt. Darin sind die letzten Logs, deine Einstellungen und die Versionen. Nicht darin sind deine Musik, deine Bibliothek und Kontodaten. Dein Windows-Benutzername wird ersetzt.</p>
+
+<h2 id="version">8. Rekordbox-Version</h2>
+<p>Das Programm ist für Rekordbox <strong>7.3.0</strong> optimiert. Mit <strong>7.2.14</strong> sind auch alle Extras an. Zeigen Browser-Ring oder Beatmatch Guide dort etwas Falsches, nimm 7.3.0. Du kannst auch <strong>jede andere Version</strong> auswählen, öffnen und benutzen. Nur ein paar Extras sind dann aus. Das Programm sagt dir das im Fenster. Du musst nichts weiter tun.</p>
+<p>Der Grund: Für diese Extras liest das Programm ein paar Werte direkt aus Rekordbox. Sie liegen in jeder Version woanders. Bei einer anderen Version liest es dort nichts. Es schreibt nie in Rekordbox.</p>
+<table>
+  <tr><th>Mit einer anderen Version</th><th></th></tr>
+  <tr><td>Geht</td><td>Jogwheels, Scratchen, Tasten, Fader, Pads mit den Farben, die Rekordbox meldet, Lampen, Decknummern</td></tr>
+  <tr><td>Ist aus</td><td>Browser-Ring im Takt, Beatmatch Guide, Blinken am Trackende, gespeicherte Hot-Cue-Farben</td></tr>
+</table>
+
+<h2 id="entfernen">9. Aktualisieren und entfernen</h2>
+<h3>Aktualisieren</h3>
+<ol>
+  <li>Schließe Rekordbox und dieses Programm.</li>
+  <li>Entpacke die neue ZIP-Datei in einen neuen Ordner und starte dort Inpulse 500 Bridge Rekordbox.exe. Deine Einstellungen und Profile bleiben.</li>
+  <li>Schau in den Reiter Einrichtung. Hat Mapping ein rotes Kreuz, importiere es neu (<a href="#mapping">Schritt 4</a>). Benutzt du „Mit Windows starten“, schalte es neu ein.</li>
+  <li>Lösche den alten Ordner.</li>
+</ol>
+<h3>Entfernen</h3>
+<ol>
+  <li>Schalte im Reiter Einrichtung <strong>Mit Windows starten</strong> aus. Schließe dann das Programm.</li>
+  <li>Lösche den Ordner <strong>Inpulse 500 Bridge Rekordbox</strong>.</li>
+  <li>Einstellungen und Logs: Drücke <kbd>Windows</kbd>+<kbd>R</kbd>, tippe <code>%LOCALAPPDATA%</code> und drücke <kbd>Enter</kbd>. Lösche dort den Ordner <strong>RekordJog</strong> (er hat noch den alten Namen).</li>
+  <li>Deinstalliere loopMIDI in den Windows-Einstellungen unter <strong>Apps</strong>, wenn kein anderes Programm es braucht.</li>
+  <li>Das Mapping kann in Rekordbox bleiben. Ohne das Programm tut es nichts.</li>
+  <li>Vielleicht noch: Dateien mit dem Namen <code>Inpulse-500-Bridge-Rekordbox-error-report-…</code> auf dem Desktop und Ordner mit dem Namen <code>Inpulse-500-Bridge-Rekordbox-loopMIDI-…</code> oder <code>rekordjog-pad-…</code> in <code>%TEMP%</code>.</li>
+</ol>
+
+<h2 id="herkunft">10. Herkunft und Lizenz</h2>
+<p>Inpulse 500 Bridge Rekordbox baut auf dem Projekt <strong>RekordJog</strong> von timkondratiev auf (<a href="https://github.com/timkondratev/RekordJog">github.com/timkondratev/RekordJog</a>, MIT-Lizenz). Die Lizenztexte aller Teile liegen im Ordner <code>licenses</code>.</p>
+<p>Rekordbox ist eine Marke der AlphaTheta Corporation. Hercules und DJControl Inpulse sind Marken der Guillemot Corporation.</p>
+
+</main>
+</body>
+</html>
