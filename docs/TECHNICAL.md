@@ -206,4 +206,4 @@ python -m unittest discover -s tests -v
 
 The additional WinMM driver test creates a temporary MIDI port for the whole system. With Rekordbox closed, it can be turned on for the test run with `$env:REKORDJOG_TEST_VIRTUAL_MIDI = '1'`.
 
-[Changelog](../CHANGELOG.md) · [MIDI reference (German)](../MIDI_REFERENCE.md)
+[Changelog](../CHANGELOG.md) · [MIDI reference](../MIDI_REFERENCE.md) · [Pad groups](PAD_GROUPS.md) · [Port test](ANSCHLUSS_TEST.md)

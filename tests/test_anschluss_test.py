@@ -104,8 +104,8 @@ class AnschlussTest(unittest.TestCase):
         root = Path(__file__).resolve().parent.parent
         self.assertTrue((root / "intern" / "Anschluss-Test.bat").is_file())
         doc = (root / "docs" / "ANSCHLUSS_TEST.md").read_text(encoding="utf-8")
-        self.assertIn("## Deutsch", doc)
-        self.assertIn("## English", doc)
+        self.assertIn("# Port test", doc)
+        self.assertNotRegex(doc, "[äöüß]")
 
     def test_the_normal_bridge_check_is_untouched(self):
         main = (Path(__file__).resolve().parent.parent / "rekordjog500" / "__main__.py").read_text(encoding="utf-8")

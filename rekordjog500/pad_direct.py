@@ -4,7 +4,7 @@ The DDJ-SX profile of Rekordbox 7.2.14 has only eight pad banks. The other group
 Rekordbox profile (`mappings/Inpulse 500 Bridge Rekordbox.midi.csv`). **Rule for the names (device finding 20.12.2026):**
 a row's function is its name in column 1, column 2 stays empty, exactly as Rekordbox saves a row made with ADD +
 LEARN; invented names or names only in column 2 do nothing. The names come from the ADD list of the MIDI window
-(`<COMMAND ... csvname=...>` in rekordbox.exe, read only), table with certainty: docs/PAD_GRUPPEN_QUELLEN.md.
+(`<COMMAND ... csvname=...>` in rekordbox.exe, read only), table with certainty: docs/PAD_GROUPS.md.
 
 * Groups with a mode (Beat Loop, Keyboard, Key Shift, Stems, Active Censor): the mode key sends the mode
   button row (Rekordbox switches the pad page on screen), the pads send `PADn_<Group>` rows. Before a pad
@@ -26,7 +26,7 @@ MODE_NOTE = 0x60                 # + index of the group: the mode button of a gr
 ROW_FIELDS = 15
 FEEDBACK_STATUS = (0x8C, 0x9C, 0x8F, 0x9F)
 
-# How sure the function names of a group are (report and docs/PAD_GRUPPEN_QUELLEN.md):
+# How sure the function names of a group are (report and docs/PAD_GROUPS.md):
 #   device  = row saved by Rekordbox itself on the device (20.12.2026)
 #   program = name read from the ADD list that sits in rekordbox.exe (csvname), not yet tried on the device
 #   derived = taken from a pattern that is proven for other numbers
@@ -165,7 +165,7 @@ def effective_functions(assignment, flipped):
                  for bank, function in enumerate(assignment.device_bank_function))
 
 
-# Not built (reason in docs/PAD_GRUPPEN_QUELLEN.md): shown in the report, never offered.
+# Not built (reason in docs/PAD_GROUPS.md): shown in the report, never offered.
 NOT_POSSIBLE = {
     "Seq. Call": "Nicht gebaut, nicht angefragt: Die Namen (SequenceCall, PADn_SequenceCall) stehen in der ADD-Liste, "
                  "setzen aber aufgezeichnete Sequenzen und die Sequencer-Tasten voraus.",
